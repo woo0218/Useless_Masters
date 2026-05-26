@@ -1,0 +1,1508 @@
+fileFormatVersion: 2
+guid: d52205e53593a4d48a4ed13894d3aca2
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -8530267482183239264
+    second: Happy_Paws_Reaction_v2_0
+  - first:
+      213: 1920131476002524126
+    second: Happy_Paws_Reaction_v2_1
+  - first:
+      213: -7865331101496455479
+    second: Happy_Paws_Reaction_v2_2
+  - first:
+      213: -1144954502463361530
+    second: Happy_Paws_Reaction_v2_3
+  - first:
+      213: -6140978988157328410
+    second: Happy_Paws_Reaction_v2_4
+  - first:
+      213: 7300280718228662537
+    second: Happy_Paws_Reaction_v2_5
+  - first:
+      213: -3344062910716434348
+    second: Happy_Paws_Reaction_v2_6
+  - first:
+      213: 49013154608301565
+    second: Happy_Paws_Reaction_v2_7
+  - first:
+      213: -4185210936292305847
+    second: Happy_Paws_Reaction_v2_8
+  - first:
+      213: 5092722405001149813
+    second: Happy_Paws_Reaction_v2_9
+  - first:
+      213: -5005326807271203848
+    second: Happy_Paws_Reaction_v2_10
+  - first:
+      213: -4934658531220794974
+    second: Happy_Paws_Reaction_v2_11
+  - first:
+      213: -8902398383211978106
+    second: Happy_Paws_Reaction_v2_12
+  - first:
+      213: -2240162677577897318
+    second: Happy_Paws_Reaction_v2_13
+  - first:
+      213: 1182398168601689447
+    second: Happy_Paws_Reaction_v2_14
+  - first:
+      213: 1363709490821310947
+    second: Happy_Paws_Reaction_v2_15
+  - first:
+      213: -5019246897696313793
+    second: Happy_Paws_Reaction_v2_16
+  - first:
+      213: -3330383626455566010
+    second: Happy_Paws_Reaction_v2_17
+  - first:
+      213: 1579197636848660525
+    second: Happy_Paws_Reaction_v2_18
+  - first:
+      213: 1936168783791450213
+    second: Happy_Paws_Reaction_v2_19
+  - first:
+      213: -7979052900994701432
+    second: Happy_Paws_Reaction_v2_20
+  - first:
+      213: 2611050711228216564
+    second: Happy_Paws_Reaction_v2_21
+  - first:
+      213: -6027102716355671586
+    second: Happy_Paws_Reaction_v2_22
+  - first:
+      213: -9214475921281352341
+    second: Happy_Paws_Reaction_v2_23
+  - first:
+      213: -8171995412410074854
+    second: Happy_Paws_Reaction_v2_24
+  - first:
+      213: 2059152978780390174
+    second: Happy_Paws_Reaction_v2_25
+  - first:
+      213: -7383404937721692792
+    second: Happy_Paws_Reaction_v2_26
+  - first:
+      213: -7153905753205646914
+    second: Happy_Paws_Reaction_v2_27
+  - first:
+      213: 8654635782329122025
+    second: Happy_Paws_Reaction_v2_28
+  - first:
+      213: -7229716581108810469
+    second: Happy_Paws_Reaction_v2_29
+  - first:
+      213: 6437154272143248727
+    second: Happy_Paws_Reaction_v2_30
+  - first:
+      213: 3746077161833919015
+    second: Happy_Paws_Reaction_v2_31
+  - first:
+      213: -7458910686967651239
+    second: Happy_Paws_Reaction_v2_32
+  - first:
+      213: 6381014472596676847
+    second: Happy_Paws_Reaction_v2_33
+  - first:
+      213: -7126451607446744549
+    second: Happy_Paws_Reaction_v2_34
+  - first:
+      213: 830971755206365740
+    second: Happy_Paws_Reaction_v2_35
+  - first:
+      213: -1238533826101400929
+    second: Happy_Paws_Reaction_v2_36
+  - first:
+      213: -3360420372761522520
+    second: Happy_Paws_Reaction_v2_37
+  - first:
+      213: -5064206532385375700
+    second: Happy_Paws_Reaction_v2_38
+  - first:
+      213: -4588519459674340672
+    second: Happy_Paws_Reaction_v2_39
+  - first:
+      213: -7359370354609437649
+    second: Happy_Paws_Reaction_v2_40
+  - first:
+      213: -3202366396414820148
+    second: Happy_Paws_Reaction_v2_41
+  - first:
+      213: 757348194720627597
+    second: Happy_Paws_Reaction_v2_42
+  - first:
+      213: -2031498993890500709
+    second: Happy_Paws_Reaction_v2_43
+  - first:
+      213: 907599613539986716
+    second: Happy_Paws_Reaction_v2_44
+  - first:
+      213: -1720620618962246015
+    second: Happy_Paws_Reaction_v2_45
+  - first:
+      213: 7146123096467218746
+    second: Happy_Paws_Reaction_v2_46
+  - first:
+      213: -7231476431035491101
+    second: Happy_Paws_Reaction_v2_47
+  - first:
+      213: -4873078113412132739
+    second: Happy_Paws_Reaction_v2_48
+  - first:
+      213: 5105814848842968960
+    second: Happy_Paws_Reaction_v2_49
+  - first:
+      213: -5899213678673442119
+    second: Happy_Paws_Reaction_v2_50
+  - first:
+      213: -2891145050697522557
+    second: Happy_Paws_Reaction_v2_51
+  - first:
+      213: -3909038683823118669
+    second: Happy_Paws_Reaction_v2_52
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 1
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Happy_Paws_Reaction_v2_0
+      rect:
+        serializedVersion: 2
+        x: 104
+        y: 559
+        width: 94
+        height: 193
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0a9f6659be66e9980800000000000000
+      internalID: -8530267482183239264
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Happy_Paws_Reaction_v2_1
+      rect:
+        serializedVersion: 2
+        x: 267
+        y: 563
+        width: 92
+        height: 189
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: edb4d25776da5aa10800000000000000
+      internalID: 1920131476002524126
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Happy_Paws_Reaction_v2_2
+      rect:
+        serializedVersion: 2
+        x: 420
+        y: 572
+        width: 85
+        height: 181
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9cec876190bb8d290800000000000000
+      internalID: -7865331101496455479
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Happy_Paws_Reaction_v2_3
+      rect:
+        serializedVersion: 2
+        x: 555
+        y: 546
+        width: 148
+        height: 184
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 60eefac32fd4c10f0800000000000000
+      internalID: -1144954502463361530
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Happy_Paws_Reaction_v2_4
+      rect:
+        serializedVersion: 2
+        x: 693
+        y: 541
+        width: 147
+        height: 184
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6e3aeb5852cd6caa0800000000000000
+      internalID: -6140978988157328410
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Happy_Paws_Reaction_v2_5
+      rect:
+        serializedVersion: 2
+        x: 909
+        y: 559
+        width: 108
+        height: 166
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 90927aa72aecf4560800000000000000
+      internalID: 7300280718228662537
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Happy_Paws_Reaction_v2_6
+      rect:
+        serializedVersion: 2
+        x: 1059
+        y: 551
+        width: 106
+        height: 179
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 458203410808791d0800000000000000
+      internalID: -3344062910716434348
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Happy_Paws_Reaction_v2_7
+      rect:
+        serializedVersion: 2
+        x: 1233
+        y: 546
+        width: 96
+        height: 199
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: df5cfb554312ea000800000000000000
+      internalID: 49013154608301565
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Happy_Paws_Reaction_v2_8
+      rect:
+        serializedVersion: 2
+        x: 1357
+        y: 547
+        width: 99
+        height: 202
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9449730e3d42be5c0800000000000000
+      internalID: -4185210936292305847
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Happy_Paws_Reaction_v2_9
+      rect:
+        serializedVersion: 2
+        x: 1602
+        y: 666
+        width: 24
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 57d34c18b0cfca640800000000000000
+      internalID: 5092722405001149813
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Happy_Paws_Reaction_v2_10
+      rect:
+        serializedVersion: 2
+        x: 1627
+        y: 675
+        width: 11
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8fb1cd3c9c1898ab0800000000000000
+      internalID: -5005326807271203848
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Happy_Paws_Reaction_v2_11
+      rect:
+        serializedVersion: 2
+        x: 1519
+        y: 563
+        width: 152
+        height: 97
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2a1dbb6f532948bb0800000000000000
+      internalID: -4934658531220794974
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Happy_Paws_Reaction_v2_12
+      rect:
+        serializedVersion: 2
+        x: 588
+        y: 265
+        width: 92
+        height: 199
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 68263af56d3547480800000000000000
+      internalID: -8902398383211978106
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Happy_Paws_Reaction_v2_13
+      rect:
+        serializedVersion: 2
+        x: 684
+        y: 265
+        width: 98
+        height: 199
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a9aa1e3e9e759e0e0800000000000000
+      internalID: -2240162677577897318
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Happy_Paws_Reaction_v2_14
+      rect:
+        serializedVersion: 2
+        x: 861
+        y: 257
+        width: 172
+        height: 228
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 76d7396aed8b86010800000000000000
+      internalID: 1182398168601689447
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Happy_Paws_Reaction_v2_15
+      rect:
+        serializedVersion: 2
+        x: 1071
+        y: 257
+        width: 150
+        height: 224
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3e9ab318e8edce210800000000000000
+      internalID: 1363709490821310947
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Happy_Paws_Reaction_v2_16
+      rect:
+        serializedVersion: 2
+        x: 1232
+        y: 422
+        width: 15
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f3e64d62a8d085ab0800000000000000
+      internalID: -5019246897696313793
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Happy_Paws_Reaction_v2_17
+      rect:
+        serializedVersion: 2
+        x: 1265
+        y: 252
+        width: 205
+        height: 216
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 649b653acb918c1d0800000000000000
+      internalID: -3330383626455566010
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Happy_Paws_Reaction_v2_18
+      rect:
+        serializedVersion: 2
+        x: 1483
+        y: 448
+        width: 24
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d20308e32ef6ae510800000000000000
+      internalID: 1579197636848660525
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Happy_Paws_Reaction_v2_19
+      rect:
+        serializedVersion: 2
+        x: 113
+        y: 252
+        width: 123
+        height: 186
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 568e6172047aeda10800000000000000
+      internalID: 1936168783791450213
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Happy_Paws_Reaction_v2_20
+      rect:
+        serializedVersion: 2
+        x: 1486
+        y: 430
+        width: 32
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 887292059a5b44190800000000000000
+      internalID: -7979052900994701432
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Happy_Paws_Reaction_v2_21
+      rect:
+        serializedVersion: 2
+        x: 1495
+        y: 255
+        width: 189
+        height: 179
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4f4f945b9c05c3420800000000000000
+      internalID: 2611050711228216564
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Happy_Paws_Reaction_v2_22
+      rect:
+        serializedVersion: 2
+        x: 267
+        y: 239
+        width: 92
+        height: 190
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ed904de230e6b5ca0800000000000000
+      internalID: -6027102716355671586
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Happy_Paws_Reaction_v2_23
+      rect:
+        serializedVersion: 2
+        x: 396
+        y: 265
+        width: 131
+        height: 164
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b6d72a058fa9f1080800000000000000
+      internalID: -9214475921281352341
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Happy_Paws_Reaction_v2_24
+      rect:
+        serializedVersion: 2
+        x: 1215
+        y: 348
+        width: 12
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a19fc21387d379e80800000000000000
+      internalID: -8171995412410074854
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Happy_Paws_Reaction_v2_25
+      rect:
+        serializedVersion: 2
+        x: 1228
+        y: 357
+        width: 8
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e13846e69b4939c10800000000000000
+      internalID: 2059152978780390174
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Happy_Paws_Reaction_v2_26
+      rect:
+        serializedVersion: 2
+        x: 142
+        y: 141
+        width: 27
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 88dbb3ef350e88990800000000000000
+      internalID: -7383404937721692792
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Happy_Paws_Reaction_v2_27
+      rect:
+        serializedVersion: 2
+        x: 334
+        y: 132
+        width: 36
+        height: 49
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: eb9dd87de9838bc90800000000000000
+      internalID: -7153905753205646914
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Happy_Paws_Reaction_v2_28
+      rect:
+        serializedVersion: 2
+        x: 502
+        y: 119
+        width: 63
+        height: 48
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9ecbc1ac3617b1870800000000000000
+      internalID: 8654635782329122025
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Happy_Paws_Reaction_v2_29
+      rect:
+        serializedVersion: 2
+        x: 666
+        y: 110
+        width: 63
+        height: 61
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b1df14cf213eaab90800000000000000
+      internalID: -7229716581108810469
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Happy_Paws_Reaction_v2_30
+      rect:
+        serializedVersion: 2
+        x: 778
+        y: 137
+        width: 36
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 75d8c7b74bd555950800000000000000
+      internalID: 6437154272143248727
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Happy_Paws_Reaction_v2_31
+      rect:
+        serializedVersion: 2
+        x: 882
+        y: 132
+        width: 43
+        height: 44
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7227054c45dbcf330800000000000000
+      internalID: 3746077161833919015
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Happy_Paws_Reaction_v2_32
+      rect:
+        serializedVersion: 2
+        x: 1038
+        y: 160
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 954adebcf30ac7890800000000000000
+      internalID: -7458910686967651239
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Happy_Paws_Reaction_v2_33
+      rect:
+        serializedVersion: 2
+        x: 1042
+        y: 165
+        width: 12
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fe060c1dadaed8850800000000000000
+      internalID: 6381014472596676847
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Happy_Paws_Reaction_v2_34
+      rect:
+        serializedVersion: 2
+        x: 153
+        y: 115
+        width: 41
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b1210254502c91d90800000000000000
+      internalID: -7126451607446744549
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Happy_Paws_Reaction_v2_35
+      rect:
+        serializedVersion: 2
+        x: 344
+        y: 110
+        width: 46
+        height: 48
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c22557f9864388b00800000000000000
+      internalID: 830971755206365740
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Happy_Paws_Reaction_v2_36
+      rect:
+        serializedVersion: 2
+        x: 1033
+        y: 146
+        width: 27
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f9aabe41c08dfcee0800000000000000
+      internalID: -1238533826101400929
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Happy_Paws_Reaction_v2_37
+      rect:
+        serializedVersion: 2
+        x: 1060
+        y: 124
+        width: 19
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8ae4099a9736d51d0800000000000000
+      internalID: -3360420372761522520
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Happy_Paws_Reaction_v2_38
+      rect:
+        serializedVersion: 2
+        x: 1188
+        y: 137
+        width: 24
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c2af4f77df258b9b0800000000000000
+      internalID: -5064206532385375700
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Happy_Paws_Reaction_v2_39
+      rect:
+        serializedVersion: 2
+        x: 1353
+        y: 128
+        width: 35
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0c2c429ccdd4250c0800000000000000
+      internalID: -4588519459674340672
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Happy_Paws_Reaction_v2_40
+      rect:
+        serializedVersion: 2
+        x: 1385
+        y: 150
+        width: 7
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f24c6f277a34ed990800000000000000
+      internalID: -7359370354609437649
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Happy_Paws_Reaction_v2_41
+      rect:
+        serializedVersion: 2
+        x: 175
+        y: 106
+        width: 43
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cc00c05bab8ee83d0800000000000000
+      internalID: -3202366396414820148
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Happy_Paws_Reaction_v2_42
+      rect:
+        serializedVersion: 2
+        x: 368
+        y: 110
+        width: 36
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d8b3b95ab24a28a00800000000000000
+      internalID: 757348194720627597
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Happy_Paws_Reaction_v2_43
+      rect:
+        serializedVersion: 2
+        x: 520
+        y: 102
+        width: 58
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b9fd79bad6aaec3e0800000000000000
+      internalID: -2031498993890500709
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Happy_Paws_Reaction_v2_44
+      rect:
+        serializedVersion: 2
+        x: 824
+        y: 102
+        width: 26
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c1d25533a01789c00800000000000000
+      internalID: 907599613539986716
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Happy_Paws_Reaction_v2_45
+      rect:
+        serializedVersion: 2
+        x: 1014
+        y: 106
+        width: 33
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 186ea8dc9a02f18e0800000000000000
+      internalID: -1720620618962246015
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Happy_Paws_Reaction_v2_46
+      rect:
+        serializedVersion: 2
+        x: 1156
+        y: 119
+        width: 26
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a31a42e28112c2360800000000000000
+      internalID: 7146123096467218746
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Happy_Paws_Reaction_v2_47
+      rect:
+        serializedVersion: 2
+        x: 1188
+        y: 120
+        width: 14
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3ec158eff72a4ab90800000000000000
+      internalID: -7231476431035491101
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Happy_Paws_Reaction_v2_48
+      rect:
+        serializedVersion: 2
+        x: 1204
+        y: 121
+        width: 15
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d70d65746495f5cb0800000000000000
+      internalID: -4873078113412132739
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Happy_Paws_Reaction_v2_49
+      rect:
+        serializedVersion: 2
+        x: 1328
+        y: 124
+        width: 12
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 08f2332ad8f7bd640800000000000000
+      internalID: 5105814848842968960
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Happy_Paws_Reaction_v2_50
+      rect:
+        serializedVersion: 2
+        x: 1338
+        y: 110
+        width: 22
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9ba4b842a68c12ea0800000000000000
+      internalID: -5899213678673442119
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Happy_Paws_Reaction_v2_51
+      rect:
+        serializedVersion: 2
+        x: 1059
+        y: 110
+        width: 11
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 382ab03f4e690e7d0800000000000000
+      internalID: -2891145050697522557
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Happy_Paws_Reaction_v2_52
+      rect:
+        serializedVersion: 2
+        x: 1214
+        y: 110
+        width: 12
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3b6667d270e40c9c0800000000000000
+      internalID: -3909038683823118669
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Happy_Paws_Reaction_v2_0: -8530267482183239264
+      Happy_Paws_Reaction_v2_1: 1920131476002524126
+      Happy_Paws_Reaction_v2_10: -5005326807271203848
+      Happy_Paws_Reaction_v2_11: -4934658531220794974
+      Happy_Paws_Reaction_v2_12: -8902398383211978106
+      Happy_Paws_Reaction_v2_13: -2240162677577897318
+      Happy_Paws_Reaction_v2_14: 1182398168601689447
+      Happy_Paws_Reaction_v2_15: 1363709490821310947
+      Happy_Paws_Reaction_v2_16: -5019246897696313793
+      Happy_Paws_Reaction_v2_17: -3330383626455566010
+      Happy_Paws_Reaction_v2_18: 1579197636848660525
+      Happy_Paws_Reaction_v2_19: 1936168783791450213
+      Happy_Paws_Reaction_v2_2: -7865331101496455479
+      Happy_Paws_Reaction_v2_20: -7979052900994701432
+      Happy_Paws_Reaction_v2_21: 2611050711228216564
+      Happy_Paws_Reaction_v2_22: -6027102716355671586
+      Happy_Paws_Reaction_v2_23: -9214475921281352341
+      Happy_Paws_Reaction_v2_24: -8171995412410074854
+      Happy_Paws_Reaction_v2_25: 2059152978780390174
+      Happy_Paws_Reaction_v2_26: -7383404937721692792
+      Happy_Paws_Reaction_v2_27: -7153905753205646914
+      Happy_Paws_Reaction_v2_28: 8654635782329122025
+      Happy_Paws_Reaction_v2_29: -7229716581108810469
+      Happy_Paws_Reaction_v2_3: -1144954502463361530
+      Happy_Paws_Reaction_v2_30: 6437154272143248727
+      Happy_Paws_Reaction_v2_31: 3746077161833919015
+      Happy_Paws_Reaction_v2_32: -7458910686967651239
+      Happy_Paws_Reaction_v2_33: 6381014472596676847
+      Happy_Paws_Reaction_v2_34: -7126451607446744549
+      Happy_Paws_Reaction_v2_35: 830971755206365740
+      Happy_Paws_Reaction_v2_36: -1238533826101400929
+      Happy_Paws_Reaction_v2_37: -3360420372761522520
+      Happy_Paws_Reaction_v2_38: -5064206532385375700
+      Happy_Paws_Reaction_v2_39: -4588519459674340672
+      Happy_Paws_Reaction_v2_4: -6140978988157328410
+      Happy_Paws_Reaction_v2_40: -7359370354609437649
+      Happy_Paws_Reaction_v2_41: -3202366396414820148
+      Happy_Paws_Reaction_v2_42: 757348194720627597
+      Happy_Paws_Reaction_v2_43: -2031498993890500709
+      Happy_Paws_Reaction_v2_44: 907599613539986716
+      Happy_Paws_Reaction_v2_45: -1720620618962246015
+      Happy_Paws_Reaction_v2_46: 7146123096467218746
+      Happy_Paws_Reaction_v2_47: -7231476431035491101
+      Happy_Paws_Reaction_v2_48: -4873078113412132739
+      Happy_Paws_Reaction_v2_49: 5105814848842968960
+      Happy_Paws_Reaction_v2_5: 7300280718228662537
+      Happy_Paws_Reaction_v2_50: -5899213678673442119
+      Happy_Paws_Reaction_v2_51: -2891145050697522557
+      Happy_Paws_Reaction_v2_52: -3909038683823118669
+      Happy_Paws_Reaction_v2_6: -3344062910716434348
+      Happy_Paws_Reaction_v2_7: 49013154608301565
+      Happy_Paws_Reaction_v2_8: -4185210936292305847
+      Happy_Paws_Reaction_v2_9: 5092722405001149813
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

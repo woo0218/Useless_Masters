@@ -1,0 +1,1014 @@
+fileFormatVersion: 2
+guid: 22b8dac7a4e6645d4ad6181bc1dc421b
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 4082571326667398886
+    second: Happy_Ears_Tail_v2_0
+  - first:
+      213: -3996474352028908185
+    second: Happy_Ears_Tail_v2_1
+  - first:
+      213: 4381629345522694264
+    second: Happy_Ears_Tail_v2_2
+  - first:
+      213: -2519599020085108041
+    second: Happy_Ears_Tail_v2_3
+  - first:
+      213: 8863873802288049754
+    second: Happy_Ears_Tail_v2_4
+  - first:
+      213: -2796098470381997370
+    second: Happy_Ears_Tail_v2_5
+  - first:
+      213: -3727627591050642345
+    second: Happy_Ears_Tail_v2_6
+  - first:
+      213: -137260292010429523
+    second: Happy_Ears_Tail_v2_7
+  - first:
+      213: -4180818696726343094
+    second: Happy_Ears_Tail_v2_8
+  - first:
+      213: 3689440642145397813
+    second: Happy_Ears_Tail_v2_9
+  - first:
+      213: 1244907874208459241
+    second: Happy_Ears_Tail_v2_10
+  - first:
+      213: -6726052669399252785
+    second: Happy_Ears_Tail_v2_11
+  - first:
+      213: -7800348992191555163
+    second: Happy_Ears_Tail_v2_12
+  - first:
+      213: -978717617338283510
+    second: Happy_Ears_Tail_v2_13
+  - first:
+      213: -349311270489320649
+    second: Happy_Ears_Tail_v2_14
+  - first:
+      213: -4228413073254187855
+    second: Happy_Ears_Tail_v2_15
+  - first:
+      213: 141279496755093525
+    second: Happy_Ears_Tail_v2_16
+  - first:
+      213: -354338590313016915
+    second: Happy_Ears_Tail_v2_17
+  - first:
+      213: -3468785848718674039
+    second: Happy_Ears_Tail_v2_18
+  - first:
+      213: -5208999312503685881
+    second: Happy_Ears_Tail_v2_19
+  - first:
+      213: 8202911636156761846
+    second: Happy_Ears_Tail_v2_20
+  - first:
+      213: 795049029562692943
+    second: Happy_Ears_Tail_v2_21
+  - first:
+      213: 2413034437682591890
+    second: Happy_Ears_Tail_v2_22
+  - first:
+      213: -3349128114184097278
+    second: Happy_Ears_Tail_v2_23
+  - first:
+      213: -4149877420278684095
+    second: Happy_Ears_Tail_v2_24
+  - first:
+      213: -8086055758096544550
+    second: Happy_Ears_Tail_v2_25
+  - first:
+      213: -215919916762149704
+    second: Happy_Ears_Tail_v2_26
+  - first:
+      213: 7945921330635420110
+    second: Happy_Ears_Tail_v2_27
+  - first:
+      213: 7769944912603918003
+    second: Happy_Ears_Tail_v2_28
+  - first:
+      213: 2036743089322967915
+    second: Happy_Ears_Tail_v2_29
+  - first:
+      213: 5233855140718048689
+    second: Happy_Ears_Tail_v2_30
+  - first:
+      213: -6233323841027094451
+    second: Happy_Ears_Tail_v2_31
+  - first:
+      213: 6638774514316638182
+    second: Happy_Ears_Tail_v2_32
+  - first:
+      213: -1993506352302375991
+    second: Happy_Ears_Tail_v2_33
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 1
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Happy_Ears_Tail_v2_0
+      rect:
+        serializedVersion: 2
+        x: 130
+        y: 807
+        width: 108
+        height: 119
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6ee9430cdf438a830800000000000000
+      internalID: 4082571326667398886
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Happy_Ears_Tail_v2_1
+      rect:
+        serializedVersion: 2
+        x: 277
+        y: 807
+        width: 109
+        height: 119
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7658b5540cba988c0800000000000000
+      internalID: -3996474352028908185
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Happy_Ears_Tail_v2_2
+      rect:
+        serializedVersion: 2
+        x: 1079
+        y: 889
+        width: 28
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 878be45ccacaecc30800000000000000
+      internalID: 4381629345522694264
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Happy_Ears_Tail_v2_3
+      rect:
+        serializedVersion: 2
+        x: 1106
+        y: 905
+        width: 15
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7b2a7676a06980dd0800000000000000
+      internalID: -2519599020085108041
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Happy_Ears_Tail_v2_4
+      rect:
+        serializedVersion: 2
+        x: 1121
+        y: 811
+        width: 106
+        height: 116
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a5e2547a24ec20b70800000000000000
+      internalID: 8863873802288049754
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Happy_Ears_Tail_v2_5
+      rect:
+        serializedVersion: 2
+        x: 1266
+        y: 811
+        width: 107
+        height: 109
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6c23edb61434239d0800000000000000
+      internalID: -2796098470381997370
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Happy_Ears_Tail_v2_6
+      rect:
+        serializedVersion: 2
+        x: 573
+        y: 807
+        width: 140
+        height: 97
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 75c3b7ca47ec44cc0800000000000000
+      internalID: -3727627591050642345
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Happy_Ears_Tail_v2_7
+      rect:
+        serializedVersion: 2
+        x: 776
+        y: 807
+        width: 135
+        height: 97
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: da3b3fcdd7a581ef0800000000000000
+      internalID: -137260292010429523
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Happy_Ears_Tail_v2_8
+      rect:
+        serializedVersion: 2
+        x: 1079
+        y: 868
+        width: 23
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a429057db8fbaf5c0800000000000000
+      internalID: -4180818696726343094
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Happy_Ears_Tail_v2_9
+      rect:
+        serializedVersion: 2
+        x: 133
+        y: 623
+        width: 97
+        height: 101
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 53c27fe67b6833330800000000000000
+      internalID: 3689440642145397813
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Happy_Ears_Tail_v2_10
+      rect:
+        serializedVersion: 2
+        x: 281
+        y: 623
+        width: 91
+        height: 110
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9e92844ad1dc64110800000000000000
+      internalID: 1244907874208459241
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Happy_Ears_Tail_v2_11
+      rect:
+        serializedVersion: 2
+        x: 383
+        y: 687
+        width: 15
+        height: 45
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fc0c3ebbbb248a2a0800000000000000
+      internalID: -6726052669399252785
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Happy_Ears_Tail_v2_12
+      rect:
+        serializedVersion: 2
+        x: 395
+        y: 667
+        width: 20
+        height: 40
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5a9985c6be79fb390800000000000000
+      internalID: -7800348992191555163
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Happy_Ears_Tail_v2_13
+      rect:
+        serializedVersion: 2
+        x: 597
+        y: 610
+        width: 129
+        height: 78
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a0a82233385ea62f0800000000000000
+      internalID: -978717617338283510
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Happy_Ears_Tail_v2_14
+      rect:
+        serializedVersion: 2
+        x: 778
+        y: 614
+        width: 133
+        height: 75
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 733917e004ff62bf0800000000000000
+      internalID: -349311270489320649
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Happy_Ears_Tail_v2_15
+      rect:
+        serializedVersion: 2
+        x: 1101
+        y: 617
+        width: 130
+        height: 76
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1bcf01586b8a155c0800000000000000
+      internalID: -4228413073254187855
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Happy_Ears_Tail_v2_16
+      rect:
+        serializedVersion: 2
+        x: 1263
+        y: 619
+        width: 130
+        height: 70
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 510222a24fce5f100800000000000000
+      internalID: 141279496755093525
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Happy_Ears_Tail_v2_17
+      rect:
+        serializedVersion: 2
+        x: 96
+        y: 305
+        width: 148
+        height: 197
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: da11e22fde2251bf0800000000000000
+      internalID: -354338590313016915
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Happy_Ears_Tail_v2_18
+      rect:
+        serializedVersion: 2
+        x: 304
+        y: 301
+        width: 86
+        height: 227
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 987b83526a56cdfc0800000000000000
+      internalID: -3468785848718674039
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Happy_Ears_Tail_v2_19
+      rect:
+        serializedVersion: 2
+        x: 456
+        y: 301
+        width: 118
+        height: 214
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 70db6f649bae5b7b0800000000000000
+      internalID: -5208999312503685881
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Happy_Ears_Tail_v2_20
+      rect:
+        serializedVersion: 2
+        x: 650
+        y: 301
+        width: 99
+        height: 217
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6f6ca051ca896d170800000000000000
+      internalID: 8202911636156761846
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Happy_Ears_Tail_v2_21
+      rect:
+        serializedVersion: 2
+        x: 854
+        y: 303
+        width: 99
+        height: 209
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f457a1a41e4980b00800000000000000
+      internalID: 795049029562692943
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Happy_Ears_Tail_v2_22
+      rect:
+        serializedVersion: 2
+        x: 1153
+        y: 421
+        width: 62
+        height: 81
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 298fad84902dc7120800000000000000
+      internalID: 2413034437682591890
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Happy_Ears_Tail_v2_23
+      rect:
+        serializedVersion: 2
+        x: 1398
+        y: 500
+        width: 11
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 20278ce79b18581d0800000000000000
+      internalID: -3349128114184097278
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Happy_Ears_Tail_v2_24
+      rect:
+        serializedVersion: 2
+        x: 1410
+        y: 491
+        width: 18
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 146efd6297ca866c0800000000000000
+      internalID: -4149877420278684095
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Happy_Ears_Tail_v2_25
+      rect:
+        serializedVersion: 2
+        x: 941
+        y: 430
+        width: 25
+        height: 59
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: adc47a8312f88cf80800000000000000
+      internalID: -8086055758096544550
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Happy_Ears_Tail_v2_26
+      rect:
+        serializedVersion: 2
+        x: 1081
+        y: 301
+        width: 121
+        height: 197
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8bcc57dcaf5e00df0800000000000000
+      internalID: -215919916762149704
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Happy_Ears_Tail_v2_27
+      rect:
+        serializedVersion: 2
+        x: 1209
+        y: 447
+        width: 21
+        height: 52
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ec139b5d955954e60800000000000000
+      internalID: 7945921330635420110
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Happy_Ears_Tail_v2_28
+      rect:
+        serializedVersion: 2
+        x: 1293
+        y: 301
+        width: 120
+        height: 192
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3be2c182bb364db60800000000000000
+      internalID: 7769944912603918003
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Happy_Ears_Tail_v2_29
+      rect:
+        serializedVersion: 2
+        x: 1419
+        y: 478
+        width: 17
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b63c3d17c07f34c10800000000000000
+      internalID: 2036743089322967915
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Happy_Ears_Tail_v2_30
+      rect:
+        serializedVersion: 2
+        x: 1070
+        y: 430
+        width: 57
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1b5f954358362a840800000000000000
+      internalID: 5233855140718048689
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Happy_Ears_Tail_v2_31
+      rect:
+        serializedVersion: 2
+        x: 395
+        y: 138
+        width: 39
+        height: 75
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d484b9dfdf8ce79a0800000000000000
+      internalID: -6233323841027094451
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Happy_Ears_Tail_v2_32
+      rect:
+        serializedVersion: 2
+        x: 404
+        y: 58
+        width: 113
+        height: 206
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6e772cd3f3aa12c50800000000000000
+      internalID: 6638774514316638182
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Happy_Ears_Tail_v2_33
+      rect:
+        serializedVersion: 2
+        x: 617
+        y: 58
+        width: 69
+        height: 185
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9cb388dd884a554e0800000000000000
+      internalID: -1993506352302375991
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Happy_Ears_Tail_v2_0: 4082571326667398886
+      Happy_Ears_Tail_v2_1: -3996474352028908185
+      Happy_Ears_Tail_v2_10: 1244907874208459241
+      Happy_Ears_Tail_v2_11: -6726052669399252785
+      Happy_Ears_Tail_v2_12: -7800348992191555163
+      Happy_Ears_Tail_v2_13: -978717617338283510
+      Happy_Ears_Tail_v2_14: -349311270489320649
+      Happy_Ears_Tail_v2_15: -4228413073254187855
+      Happy_Ears_Tail_v2_16: 141279496755093525
+      Happy_Ears_Tail_v2_17: -354338590313016915
+      Happy_Ears_Tail_v2_18: -3468785848718674039
+      Happy_Ears_Tail_v2_19: -5208999312503685881
+      Happy_Ears_Tail_v2_2: 4381629345522694264
+      Happy_Ears_Tail_v2_20: 8202911636156761846
+      Happy_Ears_Tail_v2_21: 795049029562692943
+      Happy_Ears_Tail_v2_22: 2413034437682591890
+      Happy_Ears_Tail_v2_23: -3349128114184097278
+      Happy_Ears_Tail_v2_24: -4149877420278684095
+      Happy_Ears_Tail_v2_25: -8086055758096544550
+      Happy_Ears_Tail_v2_26: -215919916762149704
+      Happy_Ears_Tail_v2_27: 7945921330635420110
+      Happy_Ears_Tail_v2_28: 7769944912603918003
+      Happy_Ears_Tail_v2_29: 2036743089322967915
+      Happy_Ears_Tail_v2_3: -2519599020085108041
+      Happy_Ears_Tail_v2_30: 5233855140718048689
+      Happy_Ears_Tail_v2_31: -6233323841027094451
+      Happy_Ears_Tail_v2_32: 6638774514316638182
+      Happy_Ears_Tail_v2_33: -1993506352302375991
+      Happy_Ears_Tail_v2_4: 8863873802288049754
+      Happy_Ears_Tail_v2_5: -2796098470381997370
+      Happy_Ears_Tail_v2_6: -3727627591050642345
+      Happy_Ears_Tail_v2_7: -137260292010429523
+      Happy_Ears_Tail_v2_8: -4180818696726343094
+      Happy_Ears_Tail_v2_9: 3689440642145397813
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

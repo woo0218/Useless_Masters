@@ -1,0 +1,24 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 320c868daf034438aba61ab40cc2e5ce, type: 3}
+  m_Name: CatScoreTuning_MVP
+  m_EditorClassIdentifier: Assembly-CSharp::UselessMasters.MiniGames.Cat.CatScoreTuningSO
+  reactionUnlockScore: 80
+  purrSecondScore: 6
+  riskSuccessScore: 90
+  riskFailurePenalty: 45
+  likedPartSecondScore: 5
+  repeatedPartPenalty: 60
+  rankB: 180
+  rankA: 360
+  rankS: 560
+  rankSPlus: 760

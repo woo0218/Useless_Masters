@@ -1,0 +1,676 @@
+fileFormatVersion: 2
+guid: 5c60b708af67941a1a33d2077e83ae6f
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -3447473791938605098
+    second: Happy_v3_belly_counter_03_0
+  - first:
+      213: 6867034156564108378
+    second: Happy_v3_belly_counter_03_1
+  - first:
+      213: 3333711679187882917
+    second: Happy_v3_belly_counter_03_2
+  - first:
+      213: 3283613073741779608
+    second: Happy_v3_belly_counter_03_3
+  - first:
+      213: -8445274776179222468
+    second: Happy_v3_belly_counter_03_4
+  - first:
+      213: 8203350472486398772
+    second: Happy_v3_belly_counter_03_5
+  - first:
+      213: 1872461622384374301
+    second: Happy_v3_belly_counter_03_6
+  - first:
+      213: -401520410019668830
+    second: Happy_v3_belly_counter_03_7
+  - first:
+      213: 2020669495383129033
+    second: Happy_v3_belly_counter_03_8
+  - first:
+      213: 5013496105919255937
+    second: Happy_v3_belly_counter_03_9
+  - first:
+      213: -1532318881455341883
+    second: Happy_v3_belly_counter_03_10
+  - first:
+      213: -4551346112053645616
+    second: Happy_v3_belly_counter_03_11
+  - first:
+      213: -7830729123716978075
+    second: Happy_v3_belly_counter_03_12
+  - first:
+      213: -3731477365012118469
+    second: Happy_v3_belly_counter_03_13
+  - first:
+      213: 14207521134909871
+    second: Happy_v3_belly_counter_03_14
+  - first:
+      213: -4684239608548767871
+    second: Happy_v3_belly_counter_03_15
+  - first:
+      213: 8313840401439635006
+    second: Happy_v3_belly_counter_03_16
+  - first:
+      213: -1998768595813968891
+    second: Happy_v3_belly_counter_03_17
+  - first:
+      213: -8223534569828671299
+    second: Happy_v3_belly_counter_03_18
+  - first:
+      213: -4332626708850620834
+    second: Happy_v3_belly_counter_03_19
+  - first:
+      213: 7327714900696116909
+    second: Happy_v3_belly_counter_03_20
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 1
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 180
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Happy_v3_belly_counter_03_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 177
+        width: 25
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6dfc70b0adc1820d0800000000000000
+      internalID: -3447473791938605098
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Happy_v3_belly_counter_03_1
+      rect:
+        serializedVersion: 2
+        x: 24
+        y: 190
+        width: 14
+        height: 5
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a545a7aae2b9c4f50800000000000000
+      internalID: 6867034156564108378
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Happy_v3_belly_counter_03_2
+      rect:
+        serializedVersion: 2
+        x: 36
+        y: 177
+        width: 14
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5a390950c19b34e20800000000000000
+      internalID: 3333711679187882917
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Happy_v3_belly_counter_03_3
+      rect:
+        serializedVersion: 2
+        x: 49
+        y: 0
+        width: 126
+        height: 195
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 892153871bcb19d20800000000000000
+      internalID: 3283613073741779608
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Happy_v3_belly_counter_03_4
+      rect:
+        serializedVersion: 2
+        x: 75
+        y: 190
+        width: 13
+        height: 5
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c385547065b5cca80800000000000000
+      internalID: -8445274776179222468
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Happy_v3_belly_counter_03_5
+      rect:
+        serializedVersion: 2
+        x: 100
+        y: 190
+        width: 13
+        height: 5
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 43ba590aac728d170800000000000000
+      internalID: 8203350472486398772
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Happy_v3_belly_counter_03_6
+      rect:
+        serializedVersion: 2
+        x: 125
+        y: 190
+        width: 14
+        height: 5
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d12b5c1cce15cf910800000000000000
+      internalID: 1872461622384374301
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Happy_v3_belly_counter_03_7
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 163
+        width: 12
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2ac55be70538d6af0800000000000000
+      internalID: -401520410019668830
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Happy_v3_belly_counter_03_8
+      rect:
+        serializedVersion: 2
+        x: 11
+        y: 150
+        width: 14
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9cb77c8333cda0c10800000000000000
+      internalID: 2020669495383129033
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Happy_v3_belly_counter_03_9
+      rect:
+        serializedVersion: 2
+        x: 24
+        y: 163
+        width: 13
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1851f1c4524839540800000000000000
+      internalID: 5013496105919255937
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Happy_v3_belly_counter_03_10
+      rect:
+        serializedVersion: 2
+        x: 36
+        y: 150
+        width: 14
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5cefa3c881c1cbae0800000000000000
+      internalID: -1532318881455341883
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Happy_v3_belly_counter_03_11
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 137
+        width: 12
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0deef2d33de56d0c0800000000000000
+      internalID: -4551346112053645616
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Happy_v3_belly_counter_03_12
+      rect:
+        serializedVersion: 2
+        x: 11
+        y: 124
+        width: 14
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 56a2b88d959a35390800000000000000
+      internalID: -7830729123716978075
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Happy_v3_belly_counter_03_13
+      rect:
+        serializedVersion: 2
+        x: 24
+        y: 137
+        width: 13
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b34ca035b11273cc0800000000000000
+      internalID: -3731477365012118469
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Happy_v3_belly_counter_03_14
+      rect:
+        serializedVersion: 2
+        x: 36
+        y: 124
+        width: 14
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fa9926a4aa9723000800000000000000
+      internalID: 14207521134909871
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Happy_v3_belly_counter_03_15
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 110
+        width: 12
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 187c2a9e4ec3efeb0800000000000000
+      internalID: -4684239608548767871
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Happy_v3_belly_counter_03_16
+      rect:
+        serializedVersion: 2
+        x: 3
+        y: 119
+        width: 9
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e36b917ebc1b06370800000000000000
+      internalID: 8313840401439635006
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Happy_v3_belly_counter_03_17
+      rect:
+        serializedVersion: 2
+        x: 24
+        y: 111
+        width: 14
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5045d425d82f244e0800000000000000
+      internalID: -1998768595813968891
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Happy_v3_belly_counter_03_18
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 63
+        height: 112
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: db0a73ff0e220ed80800000000000000
+      internalID: -8223534569828671299
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Happy_v3_belly_counter_03_19
+      rect:
+        serializedVersion: 2
+        x: 36
+        y: 98
+        width: 14
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e56c69aa6fa6fd3c0800000000000000
+      internalID: -4332626708850620834
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Happy_v3_belly_counter_03_20
+      rect:
+        serializedVersion: 2
+        x: 89
+        y: 0
+        width: 9
+        height: 5
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dae2457d0e541b560800000000000000
+      internalID: 7327714900696116909
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Happy_v3_belly_counter_03_0: -3447473791938605098
+      Happy_v3_belly_counter_03_1: 6867034156564108378
+      Happy_v3_belly_counter_03_10: -1532318881455341883
+      Happy_v3_belly_counter_03_11: -4551346112053645616
+      Happy_v3_belly_counter_03_12: -7830729123716978075
+      Happy_v3_belly_counter_03_13: -3731477365012118469
+      Happy_v3_belly_counter_03_14: 14207521134909871
+      Happy_v3_belly_counter_03_15: -4684239608548767871
+      Happy_v3_belly_counter_03_16: 8313840401439635006
+      Happy_v3_belly_counter_03_17: -1998768595813968891
+      Happy_v3_belly_counter_03_18: -8223534569828671299
+      Happy_v3_belly_counter_03_19: -4332626708850620834
+      Happy_v3_belly_counter_03_2: 3333711679187882917
+      Happy_v3_belly_counter_03_20: 7327714900696116909
+      Happy_v3_belly_counter_03_3: 3283613073741779608
+      Happy_v3_belly_counter_03_4: -8445274776179222468
+      Happy_v3_belly_counter_03_5: 8203350472486398772
+      Happy_v3_belly_counter_03_6: 1872461622384374301
+      Happy_v3_belly_counter_03_7: -401520410019668830
+      Happy_v3_belly_counter_03_8: 2020669495383129033
+      Happy_v3_belly_counter_03_9: 5013496105919255937
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

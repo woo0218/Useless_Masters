@@ -1,0 +1,676 @@
+fileFormatVersion: 2
+guid: b38e570db3f9d488886545560e341bc3
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 4698717791203803426
+    second: HandCursor_clean_candidate_01_0
+  - first:
+      213: 8354132848455566022
+    second: HandCursor_clean_candidate_01_1
+  - first:
+      213: 8673492007764340856
+    second: HandCursor_clean_candidate_01_2
+  - first:
+      213: 404138139527560967
+    second: HandCursor_clean_candidate_01_3
+  - first:
+      213: 1541948470835383531
+    second: HandCursor_clean_candidate_01_4
+  - first:
+      213: 5458519382272997260
+    second: HandCursor_clean_candidate_01_5
+  - first:
+      213: -3968897146679099252
+    second: HandCursor_clean_candidate_01_6
+  - first:
+      213: 6733787924046487774
+    second: HandCursor_clean_candidate_01_7
+  - first:
+      213: 2858461973228499458
+    second: HandCursor_clean_candidate_01_8
+  - first:
+      213: -4732777565917211031
+    second: HandCursor_clean_candidate_01_9
+  - first:
+      213: 7461171889995303990
+    second: HandCursor_clean_candidate_01_10
+  - first:
+      213: -3552629111391082206
+    second: HandCursor_clean_candidate_01_11
+  - first:
+      213: -4716027410350735431
+    second: HandCursor_clean_candidate_01_12
+  - first:
+      213: -6445527505602206887
+    second: HandCursor_clean_candidate_01_13
+  - first:
+      213: 565065433977045188
+    second: HandCursor_clean_candidate_01_14
+  - first:
+      213: 3639504905440305714
+    second: HandCursor_clean_candidate_01_15
+  - first:
+      213: -7286732830787913906
+    second: HandCursor_clean_candidate_01_16
+  - first:
+      213: -2197036599567114924
+    second: HandCursor_clean_candidate_01_17
+  - first:
+      213: 5487815262361915034
+    second: HandCursor_clean_candidate_01_18
+  - first:
+      213: -976043982504672956
+    second: HandCursor_clean_candidate_01_19
+  - first:
+      213: -3258376555711746560
+    second: HandCursor_clean_candidate_01_20
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: HandCursor_clean_candidate_01_0
+      rect:
+        serializedVersion: 2
+        x: 148
+        y: 556
+        width: 278
+        height: 326
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 221c28cafe2353140800000000000000
+      internalID: 4698717791203803426
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HandCursor_clean_candidate_01_1
+      rect:
+        serializedVersion: 2
+        x: 1250
+        y: 556
+        width: 279
+        height: 325
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6c2cd964097dfe370800000000000000
+      internalID: 8354132848455566022
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HandCursor_clean_candidate_01_2
+      rect:
+        serializedVersion: 2
+        x: 1291
+        y: 876
+        width: 9
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 870bbf4e60f6e5870800000000000000
+      internalID: 8673492007764340856
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HandCursor_clean_candidate_01_3
+      rect:
+        serializedVersion: 2
+        x: 655
+        y: 576
+        width: 341
+        height: 207
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 70f3ab62f79cb9500800000000000000
+      internalID: 404138139527560967
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HandCursor_clean_candidate_01_4
+      rect:
+        serializedVersion: 2
+        x: 1223
+        y: 769
+        width: 26
+        height: 56
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bec8912f6f9166510800000000000000
+      internalID: 1541948470835383531
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HandCursor_clean_candidate_01_5
+      rect:
+        serializedVersion: 2
+        x: 1504
+        y: 645
+        width: 26
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c8777fb257e80cb40800000000000000
+      internalID: 5458519382272997260
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HandCursor_clean_candidate_01_6
+      rect:
+        serializedVersion: 2
+        x: 1527
+        y: 673
+        width: 9
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c80812eb215abe8c0800000000000000
+      internalID: -3968897146679099252
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HandCursor_clean_candidate_01_7
+      rect:
+        serializedVersion: 2
+        x: 1235
+        y: 603
+        width: 31
+        height: 59
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ed02b959078337d50800000000000000
+      internalID: 6733787924046487774
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HandCursor_clean_candidate_01_8
+      rect:
+        serializedVersion: 2
+        x: 780
+        y: 457
+        width: 12
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2023f36150c4ba720800000000000000
+      internalID: 2858461973228499458
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HandCursor_clean_candidate_01_9
+      rect:
+        serializedVersion: 2
+        x: 177
+        y: 125
+        width: 262
+        height: 321
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 966119e01ebc15eb0800000000000000
+      internalID: -4732777565917211031
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HandCursor_clean_candidate_01_10
+      rect:
+        serializedVersion: 2
+        x: 360
+        y: 405
+        width: 22
+        height: 43
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 63ccc4f8d486b8760800000000000000
+      internalID: 7461171889995303990
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HandCursor_clean_candidate_01_11
+      rect:
+        serializedVersion: 2
+        x: 696
+        y: 398
+        width: 42
+        height: 43
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 229a2d455a682bec0800000000000000
+      internalID: -3552629111391082206
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HandCursor_clean_candidate_01_12
+      rect:
+        serializedVersion: 2
+        x: 697
+        y: 113
+        width: 275
+        height: 333
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9bff90f8e0e4d8eb0800000000000000
+      internalID: -4716027410350735431
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HandCursor_clean_candidate_01_13
+      rect:
+        serializedVersion: 2
+        x: 942
+        y: 440
+        width: 12
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 953229e22e2ec86a0800000000000000
+      internalID: -6445527505602206887
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HandCursor_clean_candidate_01_14
+      rect:
+        serializedVersion: 2
+        x: 134
+        y: 355
+        width: 47
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4c0cd03b40487d700800000000000000
+      internalID: 565065433977045188
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HandCursor_clean_candidate_01_15
+      rect:
+        serializedVersion: 2
+        x: 164
+        y: 378
+        width: 28
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 232af07bd6e128230800000000000000
+      internalID: 3639504905440305714
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HandCursor_clean_candidate_01_16
+      rect:
+        serializedVersion: 2
+        x: 987
+        y: 377
+        width: 11
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e47b5bfd81350ea90800000000000000
+      internalID: -7286732830787913906
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HandCursor_clean_candidate_01_17
+      rect:
+        serializedVersion: 2
+        x: 131
+        y: 323
+        width: 38
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 45d15446ade8281e0800000000000000
+      internalID: -2197036599567114924
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HandCursor_clean_candidate_01_18
+      rect:
+        serializedVersion: 2
+        x: 679
+        y: 331
+        width: 11
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a9e8c0ac7e2a82c40800000000000000
+      internalID: 5487815262361915034
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HandCursor_clean_candidate_01_19
+      rect:
+        serializedVersion: 2
+        x: 1018
+        y: 277
+        width: 11
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 441c6a15b256472f0800000000000000
+      internalID: -976043982504672956
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HandCursor_clean_candidate_01_20
+      rect:
+        serializedVersion: 2
+        x: 973
+        y: 202
+        width: 40
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 00e275449cbe7c2d0800000000000000
+      internalID: -3258376555711746560
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      HandCursor_clean_candidate_01_0: 4698717791203803426
+      HandCursor_clean_candidate_01_1: 8354132848455566022
+      HandCursor_clean_candidate_01_10: 7461171889995303990
+      HandCursor_clean_candidate_01_11: -3552629111391082206
+      HandCursor_clean_candidate_01_12: -4716027410350735431
+      HandCursor_clean_candidate_01_13: -6445527505602206887
+      HandCursor_clean_candidate_01_14: 565065433977045188
+      HandCursor_clean_candidate_01_15: 3639504905440305714
+      HandCursor_clean_candidate_01_16: -7286732830787913906
+      HandCursor_clean_candidate_01_17: -2197036599567114924
+      HandCursor_clean_candidate_01_18: 5487815262361915034
+      HandCursor_clean_candidate_01_19: -976043982504672956
+      HandCursor_clean_candidate_01_2: 8673492007764340856
+      HandCursor_clean_candidate_01_20: -3258376555711746560
+      HandCursor_clean_candidate_01_3: 404138139527560967
+      HandCursor_clean_candidate_01_4: 1541948470835383531
+      HandCursor_clean_candidate_01_5: 5458519382272997260
+      HandCursor_clean_candidate_01_6: -3968897146679099252
+      HandCursor_clean_candidate_01_7: 6733787924046487774
+      HandCursor_clean_candidate_01_8: 2858461973228499458
+      HandCursor_clean_candidate_01_9: -4732777565917211031
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

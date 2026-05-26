@@ -1,0 +1,832 @@
+fileFormatVersion: 2
+guid: 8a5f5107ce4734dfe8f922bd50faa54d
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 7292796394007280658
+    second: Happy_v4_warning_paw_sheet_alpha_0
+  - first:
+      213: -7564878754479955347
+    second: Happy_v4_warning_paw_sheet_alpha_1
+  - first:
+      213: -4532957073951718103
+    second: Happy_v4_warning_paw_sheet_alpha_2
+  - first:
+      213: 8953911022513610430
+    second: Happy_v4_warning_paw_sheet_alpha_3
+  - first:
+      213: -3266171645826782521
+    second: Happy_v4_warning_paw_sheet_alpha_4
+  - first:
+      213: -4140111244616860141
+    second: Happy_v4_warning_paw_sheet_alpha_5
+  - first:
+      213: 4029761982112156047
+    second: Happy_v4_warning_paw_sheet_alpha_6
+  - first:
+      213: 4878208754971790475
+    second: Happy_v4_warning_paw_sheet_alpha_7
+  - first:
+      213: -5199620041619017719
+    second: Happy_v4_warning_paw_sheet_alpha_8
+  - first:
+      213: 1288364177580421091
+    second: Happy_v4_warning_paw_sheet_alpha_9
+  - first:
+      213: -8755136966786692760
+    second: Happy_v4_warning_paw_sheet_alpha_10
+  - first:
+      213: -2056086333726164900
+    second: Happy_v4_warning_paw_sheet_alpha_11
+  - first:
+      213: -4839172420063839961
+    second: Happy_v4_warning_paw_sheet_alpha_12
+  - first:
+      213: 4145115656046423442
+    second: Happy_v4_warning_paw_sheet_alpha_13
+  - first:
+      213: 6199214710227348548
+    second: Happy_v4_warning_paw_sheet_alpha_14
+  - first:
+      213: 2609494373296563967
+    second: Happy_v4_warning_paw_sheet_alpha_15
+  - first:
+      213: 6707948649255383810
+    second: Happy_v4_warning_paw_sheet_alpha_16
+  - first:
+      213: -8198888964211209498
+    second: Happy_v4_warning_paw_sheet_alpha_17
+  - first:
+      213: -7781017536404760282
+    second: Happy_v4_warning_paw_sheet_alpha_18
+  - first:
+      213: -3987238992302610059
+    second: Happy_v4_warning_paw_sheet_alpha_19
+  - first:
+      213: 5105583906922784713
+    second: Happy_v4_warning_paw_sheet_alpha_20
+  - first:
+      213: -5436279136156592986
+    second: Happy_v4_warning_paw_sheet_alpha_21
+  - first:
+      213: 4777010419597637219
+    second: Happy_v4_warning_paw_sheet_alpha_22
+  - first:
+      213: -8154065770238511785
+    second: Happy_v4_warning_paw_sheet_alpha_23
+  - first:
+      213: -6081372883305232995
+    second: Happy_v4_warning_paw_sheet_alpha_24
+  - first:
+      213: 8893149163421661927
+    second: Happy_v4_warning_paw_sheet_alpha_25
+  - first:
+      213: -3303923289722213854
+    second: Happy_v4_warning_paw_sheet_alpha_26
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Happy_v4_warning_paw_sheet_alpha_0
+      rect:
+        serializedVersion: 2
+        x: 907
+        y: 967
+        width: 34
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 21cbd047ea7353560800000000000000
+      internalID: 7292796394007280658
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Happy_v4_warning_paw_sheet_alpha_1
+      rect:
+        serializedVersion: 2
+        x: 42
+        y: 762
+        width: 305
+        height: 203
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d62a25e6ad6240790800000000000000
+      internalID: -7564878754479955347
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Happy_v4_warning_paw_sheet_alpha_2
+      rect:
+        serializedVersion: 2
+        x: 359
+        y: 760
+        width: 268
+        height: 205
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9258301de83b711c0800000000000000
+      internalID: -4532957073951718103
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Happy_v4_warning_paw_sheet_alpha_3
+      rect:
+        serializedVersion: 2
+        x: 647
+        y: 758
+        width: 297
+        height: 206
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ebed06792aea24c70800000000000000
+      internalID: 8953911022513610430
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Happy_v4_warning_paw_sheet_alpha_4
+      rect:
+        serializedVersion: 2
+        x: 903
+        y: 949
+        width: 36
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7caaa0b613a3ca2d0800000000000000
+      internalID: -3266171645826782521
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Happy_v4_warning_paw_sheet_alpha_5
+      rect:
+        serializedVersion: 2
+        x: 954
+        y: 757
+        width: 265
+        height: 202
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 31ef20e12ce5b86c0800000000000000
+      internalID: -4140111244616860141
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Happy_v4_warning_paw_sheet_alpha_6
+      rect:
+        serializedVersion: 2
+        x: 1212
+        y: 755
+        width: 302
+        height: 199
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f894b211c279ce730800000000000000
+      internalID: 4029761982112156047
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Happy_v4_warning_paw_sheet_alpha_7
+      rect:
+        serializedVersion: 2
+        x: 42
+        y: 504
+        width: 274
+        height: 212
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b8c4b4c4401e2b340800000000000000
+      internalID: 4878208754971790475
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Happy_v4_warning_paw_sheet_alpha_8
+      rect:
+        serializedVersion: 2
+        x: 356
+        y: 503
+        width: 268
+        height: 201
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 900fb44fe1d37d7b0800000000000000
+      internalID: -5199620041619017719
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Happy_v4_warning_paw_sheet_alpha_9
+      rect:
+        serializedVersion: 2
+        x: 358
+        y: 689
+        width: 8
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3efe40ab46031e110800000000000000
+      internalID: 1288364177580421091
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Happy_v4_warning_paw_sheet_alpha_10
+      rect:
+        serializedVersion: 2
+        x: 364
+        y: 692
+        width: 10
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 869c9ceb0518f7680800000000000000
+      internalID: -8755136966786692760
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Happy_v4_warning_paw_sheet_alpha_11
+      rect:
+        serializedVersion: 2
+        x: 657
+        y: 503
+        width: 271
+        height: 191
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c5877b28f505773e0800000000000000
+      internalID: -2056086333726164900
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Happy_v4_warning_paw_sheet_alpha_12
+      rect:
+        serializedVersion: 2
+        x: 962
+        y: 676
+        width: 20
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7293a3fa25ec7dcb0800000000000000
+      internalID: -4839172420063839961
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Happy_v4_warning_paw_sheet_alpha_13
+      rect:
+        serializedVersion: 2
+        x: 959
+        y: 502
+        width: 270
+        height: 172
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 29dae873ab8668930800000000000000
+      internalID: 4145115656046423442
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Happy_v4_warning_paw_sheet_alpha_14
+      rect:
+        serializedVersion: 2
+        x: 1262
+        y: 501
+        width: 262
+        height: 171
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 44c2a712fe8080650800000000000000
+      internalID: 6199214710227348548
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Happy_v4_warning_paw_sheet_alpha_15
+      rect:
+        serializedVersion: 2
+        x: 55
+        y: 268
+        width: 290
+        height: 189
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ff6e8bb8e49c63420800000000000000
+      internalID: 2609494373296563967
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Happy_v4_warning_paw_sheet_alpha_16
+      rect:
+        serializedVersion: 2
+        x: 385
+        y: 268
+        width: 339
+        height: 188
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 203bd6a91cb671d50800000000000000
+      internalID: 6707948649255383810
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Happy_v4_warning_paw_sheet_alpha_17
+      rect:
+        serializedVersion: 2
+        x: 744
+        y: 268
+        width: 332
+        height: 188
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6ea02573de1b73e80800000000000000
+      internalID: -8198888964211209498
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Happy_v4_warning_paw_sheet_alpha_18
+      rect:
+        serializedVersion: 2
+        x: 1153
+        y: 267
+        width: 272
+        height: 186
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6295287b6c5440490800000000000000
+      internalID: -7781017536404760282
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Happy_v4_warning_paw_sheet_alpha_19
+      rect:
+        serializedVersion: 2
+        x: 62
+        y: 40
+        width: 281
+        height: 189
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5796735034b7aa8c0800000000000000
+      internalID: -3987238992302610059
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Happy_v4_warning_paw_sheet_alpha_20
+      rect:
+        serializedVersion: 2
+        x: 448
+        y: 40
+        width: 283
+        height: 189
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9c76517438daad640800000000000000
+      internalID: 5105583906922784713
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Happy_v4_warning_paw_sheet_alpha_21
+      rect:
+        serializedVersion: 2
+        x: 719
+        y: 93
+        width: 24
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6a4d485ade47e84b0800000000000000
+      internalID: -5436279136156592986
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Happy_v4_warning_paw_sheet_alpha_22
+      rect:
+        serializedVersion: 2
+        x: 724
+        y: 104
+        width: 27
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 366f47cbaa95b4240800000000000000
+      internalID: 4777010419597637219
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Happy_v4_warning_paw_sheet_alpha_23
+      rect:
+        serializedVersion: 2
+        x: 802
+        y: 39
+        width: 290
+        height: 191
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 755f2c15260f6de80800000000000000
+      internalID: -8154065770238511785
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Happy_v4_warning_paw_sheet_alpha_24
+      rect:
+        serializedVersion: 2
+        x: 1088
+        y: 77
+        width: 16
+        height: 37
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d9506e7459f9a9ba0800000000000000
+      internalID: -6081372883305232995
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Happy_v4_warning_paw_sheet_alpha_25
+      rect:
+        serializedVersion: 2
+        x: 1101
+        y: 83
+        width: 11
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7ea7f44db00da6b70800000000000000
+      internalID: 8893149163421661927
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Happy_v4_warning_paw_sheet_alpha_26
+      rect:
+        serializedVersion: 2
+        x: 1154
+        y: 36
+        width: 270
+        height: 189
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 22aa7fed54b1622d0800000000000000
+      internalID: -3303923289722213854
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Happy_v4_warning_paw_sheet_alpha_0: 7292796394007280658
+      Happy_v4_warning_paw_sheet_alpha_1: -7564878754479955347
+      Happy_v4_warning_paw_sheet_alpha_10: -8755136966786692760
+      Happy_v4_warning_paw_sheet_alpha_11: -2056086333726164900
+      Happy_v4_warning_paw_sheet_alpha_12: -4839172420063839961
+      Happy_v4_warning_paw_sheet_alpha_13: 4145115656046423442
+      Happy_v4_warning_paw_sheet_alpha_14: 6199214710227348548
+      Happy_v4_warning_paw_sheet_alpha_15: 2609494373296563967
+      Happy_v4_warning_paw_sheet_alpha_16: 6707948649255383810
+      Happy_v4_warning_paw_sheet_alpha_17: -8198888964211209498
+      Happy_v4_warning_paw_sheet_alpha_18: -7781017536404760282
+      Happy_v4_warning_paw_sheet_alpha_19: -3987238992302610059
+      Happy_v4_warning_paw_sheet_alpha_2: -4532957073951718103
+      Happy_v4_warning_paw_sheet_alpha_20: 5105583906922784713
+      Happy_v4_warning_paw_sheet_alpha_21: -5436279136156592986
+      Happy_v4_warning_paw_sheet_alpha_22: 4777010419597637219
+      Happy_v4_warning_paw_sheet_alpha_23: -8154065770238511785
+      Happy_v4_warning_paw_sheet_alpha_24: -6081372883305232995
+      Happy_v4_warning_paw_sheet_alpha_25: 8893149163421661927
+      Happy_v4_warning_paw_sheet_alpha_26: -3303923289722213854
+      Happy_v4_warning_paw_sheet_alpha_3: 8953911022513610430
+      Happy_v4_warning_paw_sheet_alpha_4: -3266171645826782521
+      Happy_v4_warning_paw_sheet_alpha_5: -4140111244616860141
+      Happy_v4_warning_paw_sheet_alpha_6: 4029761982112156047
+      Happy_v4_warning_paw_sheet_alpha_7: 4878208754971790475
+      Happy_v4_warning_paw_sheet_alpha_8: -5199620041619017719
+      Happy_v4_warning_paw_sheet_alpha_9: 1288364177580421091
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

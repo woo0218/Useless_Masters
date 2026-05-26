@@ -1,0 +1,650 @@
+fileFormatVersion: 2
+guid: 588d37d1442604eac829877078617a1f
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -7194827684017360802
+    second: Happy_v4_belly_reactions_sheet_alpha_0
+  - first:
+      213: 1493089774653768608
+    second: Happy_v4_belly_reactions_sheet_alpha_1
+  - first:
+      213: -5344637783814470385
+    second: Happy_v4_belly_reactions_sheet_alpha_2
+  - first:
+      213: 890619482513893225
+    second: Happy_v4_belly_reactions_sheet_alpha_3
+  - first:
+      213: 5561447049067960525
+    second: Happy_v4_belly_reactions_sheet_alpha_4
+  - first:
+      213: -2092504780268339822
+    second: Happy_v4_belly_reactions_sheet_alpha_5
+  - first:
+      213: 9218748468508181542
+    second: Happy_v4_belly_reactions_sheet_alpha_6
+  - first:
+      213: -6034049196774584670
+    second: Happy_v4_belly_reactions_sheet_alpha_7
+  - first:
+      213: 4982761990504881522
+    second: Happy_v4_belly_reactions_sheet_alpha_8
+  - first:
+      213: -3280901067406372653
+    second: Happy_v4_belly_reactions_sheet_alpha_9
+  - first:
+      213: 817526062284449093
+    second: Happy_v4_belly_reactions_sheet_alpha_10
+  - first:
+      213: -387918109476668896
+    second: Happy_v4_belly_reactions_sheet_alpha_11
+  - first:
+      213: 2444625406017133675
+    second: Happy_v4_belly_reactions_sheet_alpha_12
+  - first:
+      213: 3132164361181705418
+    second: Happy_v4_belly_reactions_sheet_alpha_13
+  - first:
+      213: 5036814207483302880
+    second: Happy_v4_belly_reactions_sheet_alpha_14
+  - first:
+      213: 5830868553625437047
+    second: Happy_v4_belly_reactions_sheet_alpha_15
+  - first:
+      213: 8312909408881202221
+    second: Happy_v4_belly_reactions_sheet_alpha_16
+  - first:
+      213: -4910789808596590720
+    second: Happy_v4_belly_reactions_sheet_alpha_17
+  - first:
+      213: 2707335178325554588
+    second: Happy_v4_belly_reactions_sheet_alpha_18
+  - first:
+      213: -2126410587142289099
+    second: Happy_v4_belly_reactions_sheet_alpha_19
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Happy_v4_belly_reactions_sheet_alpha_0
+      rect:
+        serializedVersion: 2
+        x: 38
+        y: 623
+        width: 305
+        height: 218
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e50bff95756d62c90800000000000000
+      internalID: -7194827684017360802
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Happy_v4_belly_reactions_sheet_alpha_1
+      rect:
+        serializedVersion: 2
+        x: 376
+        y: 623
+        width: 315
+        height: 219
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0a381044d3588b410800000000000000
+      internalID: 1493089774653768608
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Happy_v4_belly_reactions_sheet_alpha_2
+      rect:
+        serializedVersion: 2
+        x: 730
+        y: 623
+        width: 315
+        height: 218
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f058b92b04804d5b0800000000000000
+      internalID: -5344637783814470385
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Happy_v4_belly_reactions_sheet_alpha_3
+      rect:
+        serializedVersion: 2
+        x: 1090
+        y: 623
+        width: 313
+        height: 218
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 967684d53bd1c5c00800000000000000
+      internalID: 890619482513893225
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Happy_v4_belly_reactions_sheet_alpha_4
+      rect:
+        serializedVersion: 2
+        x: 1437
+        y: 623
+        width: 311
+        height: 219
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dc817d410aa3e2d40800000000000000
+      internalID: 5561447049067960525
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Happy_v4_belly_reactions_sheet_alpha_5
+      rect:
+        serializedVersion: 2
+        x: 35
+        y: 445
+        width: 10
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 29d7c492dfde5f2e0800000000000000
+      internalID: -2092504780268339822
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Happy_v4_belly_reactions_sheet_alpha_6
+      rect:
+        serializedVersion: 2
+        x: 40
+        y: 347
+        width: 271
+        height: 204
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6244b1b93e29fef70800000000000000
+      internalID: 9218748468508181542
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Happy_v4_belly_reactions_sheet_alpha_7
+      rect:
+        serializedVersion: 2
+        x: 326
+        y: 346
+        width: 276
+        height: 204
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2ae050da930c24ca0800000000000000
+      internalID: -6034049196774584670
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Happy_v4_belly_reactions_sheet_alpha_8
+      rect:
+        serializedVersion: 2
+        x: 613
+        y: 346
+        width: 273
+        height: 204
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 27d9c5c61a3562540800000000000000
+      internalID: 4982761990504881522
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Happy_v4_belly_reactions_sheet_alpha_9
+      rect:
+        serializedVersion: 2
+        x: 888
+        y: 348
+        width: 275
+        height: 203
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3d01b06bcd5e772d0800000000000000
+      internalID: -3280901067406372653
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Happy_v4_belly_reactions_sheet_alpha_10
+      rect:
+        serializedVersion: 2
+        x: 1169
+        y: 346
+        width: 276
+        height: 208
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 545a6194f9f685b00800000000000000
+      internalID: 817526062284449093
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Happy_v4_belly_reactions_sheet_alpha_11
+      rect:
+        serializedVersion: 2
+        x: 1469
+        y: 345
+        width: 277
+        height: 207
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 02ab3b2e886dd9af0800000000000000
+      internalID: -387918109476668896
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Happy_v4_belly_reactions_sheet_alpha_12
+      rect:
+        serializedVersion: 2
+        x: 29
+        y: 58
+        width: 287
+        height: 223
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b6cdb86cadd0de120800000000000000
+      internalID: 2444625406017133675
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Happy_v4_belly_reactions_sheet_alpha_13
+      rect:
+        serializedVersion: 2
+        x: 306
+        y: 153
+        width: 22
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ac4bf5e34eea77b20800000000000000
+      internalID: 3132164361181705418
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Happy_v4_belly_reactions_sheet_alpha_14
+      rect:
+        serializedVersion: 2
+        x: 307
+        y: 61
+        width: 282
+        height: 220
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0e3dea4e5db56e540800000000000000
+      internalID: 5036814207483302880
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Happy_v4_belly_reactions_sheet_alpha_15
+      rect:
+        serializedVersion: 2
+        x: 598
+        y: 64
+        width: 273
+        height: 216
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 77307d66e086be050800000000000000
+      internalID: 5830868553625437047
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Happy_v4_belly_reactions_sheet_alpha_16
+      rect:
+        serializedVersion: 2
+        x: 891
+        y: 62
+        width: 292
+        height: 219
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d24dd5e40136d5370800000000000000
+      internalID: 8312909408881202221
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Happy_v4_belly_reactions_sheet_alpha_17
+      rect:
+        serializedVersion: 2
+        x: 1199
+        y: 163
+        width: 15
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 08fddf300be59dbb0800000000000000
+      internalID: -4910789808596590720
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Happy_v4_belly_reactions_sheet_alpha_18
+      rect:
+        serializedVersion: 2
+        x: 1204
+        y: 65
+        width: 260
+        height: 215
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c9573082003629520800000000000000
+      internalID: 2707335178325554588
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Happy_v4_belly_reactions_sheet_alpha_19
+      rect:
+        serializedVersion: 2
+        x: 1470
+        y: 64
+        width: 282
+        height: 218
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 53901c256d87d72e0800000000000000
+      internalID: -2126410587142289099
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Happy_v4_belly_reactions_sheet_alpha_0: -7194827684017360802
+      Happy_v4_belly_reactions_sheet_alpha_1: 1493089774653768608
+      Happy_v4_belly_reactions_sheet_alpha_10: 817526062284449093
+      Happy_v4_belly_reactions_sheet_alpha_11: -387918109476668896
+      Happy_v4_belly_reactions_sheet_alpha_12: 2444625406017133675
+      Happy_v4_belly_reactions_sheet_alpha_13: 3132164361181705418
+      Happy_v4_belly_reactions_sheet_alpha_14: 5036814207483302880
+      Happy_v4_belly_reactions_sheet_alpha_15: 5830868553625437047
+      Happy_v4_belly_reactions_sheet_alpha_16: 8312909408881202221
+      Happy_v4_belly_reactions_sheet_alpha_17: -4910789808596590720
+      Happy_v4_belly_reactions_sheet_alpha_18: 2707335178325554588
+      Happy_v4_belly_reactions_sheet_alpha_19: -2126410587142289099
+      Happy_v4_belly_reactions_sheet_alpha_2: -5344637783814470385
+      Happy_v4_belly_reactions_sheet_alpha_3: 890619482513893225
+      Happy_v4_belly_reactions_sheet_alpha_4: 5561447049067960525
+      Happy_v4_belly_reactions_sheet_alpha_5: -2092504780268339822
+      Happy_v4_belly_reactions_sheet_alpha_6: 9218748468508181542
+      Happy_v4_belly_reactions_sheet_alpha_7: -6034049196774584670
+      Happy_v4_belly_reactions_sheet_alpha_8: 4982761990504881522
+      Happy_v4_belly_reactions_sheet_alpha_9: -3280901067406372653
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

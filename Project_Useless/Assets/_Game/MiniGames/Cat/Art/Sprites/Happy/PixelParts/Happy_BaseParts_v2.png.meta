@@ -1,0 +1,650 @@
+fileFormatVersion: 2
+guid: c9447eca5fb254138803e67c3ecec1ab
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -655685345275475957
+    second: Happy_BaseParts_v2_0
+  - first:
+      213: 1747752108207600012
+    second: Happy_BaseParts_v2_1
+  - first:
+      213: -9053136017835382024
+    second: Happy_BaseParts_v2_2
+  - first:
+      213: -753103932224997759
+    second: Happy_BaseParts_v2_3
+  - first:
+      213: 7277249053070752513
+    second: Happy_BaseParts_v2_4
+  - first:
+      213: 3872409273219394150
+    second: Happy_BaseParts_v2_5
+  - first:
+      213: -6894819253803516951
+    second: Happy_BaseParts_v2_6
+  - first:
+      213: -2149233684004838049
+    second: Happy_BaseParts_v2_7
+  - first:
+      213: -465403504472800306
+    second: Happy_BaseParts_v2_8
+  - first:
+      213: 4802191885968391321
+    second: Happy_BaseParts_v2_9
+  - first:
+      213: 6910731197229595816
+    second: Happy_BaseParts_v2_10
+  - first:
+      213: 2565867880713749759
+    second: Happy_BaseParts_v2_11
+  - first:
+      213: -1802031665940383398
+    second: Happy_BaseParts_v2_12
+  - first:
+      213: 6332516581664743869
+    second: Happy_BaseParts_v2_13
+  - first:
+      213: 6899393633457184888
+    second: Happy_BaseParts_v2_14
+  - first:
+      213: -4434792011520312645
+    second: Happy_BaseParts_v2_15
+  - first:
+      213: -6093833024373124674
+    second: Happy_BaseParts_v2_16
+  - first:
+      213: -8125506968510735364
+    second: Happy_BaseParts_v2_17
+  - first:
+      213: -8241580167297381659
+    second: Happy_BaseParts_v2_18
+  - first:
+      213: 5787854396696289265
+    second: Happy_BaseParts_v2_19
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 1
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Happy_BaseParts_v2_0
+      rect:
+        serializedVersion: 2
+        x: 128
+        y: 499
+        width: 782
+        height: 470
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b080d6607a986e6f0800000000000000
+      internalID: -655685345275475957
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Happy_BaseParts_v2_1
+      rect:
+        serializedVersion: 2
+        x: 1094
+        y: 633
+        width: 304
+        height: 306
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c81772d4843414810800000000000000
+      internalID: 1747752108207600012
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Happy_BaseParts_v2_2
+      rect:
+        serializedVersion: 2
+        x: 1053
+        y: 556
+        width: 103
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8faa0a1e1cccc5280800000000000000
+      internalID: -9053136017835382024
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Happy_BaseParts_v2_3
+      rect:
+        serializedVersion: 2
+        x: 1053
+        y: 541
+        width: 99
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 18677c8b6ff6c85f0800000000000000
+      internalID: -753103932224997759
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Happy_BaseParts_v2_4
+      rect:
+        serializedVersion: 2
+        x: 1345
+        y: 555
+        width: 97
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 10b745e057bfdf460800000000000000
+      internalID: 7277249053070752513
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Happy_BaseParts_v2_5
+      rect:
+        serializedVersion: 2
+        x: 1346
+        y: 541
+        width: 96
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 66aab2397bf8db530800000000000000
+      internalID: 3872409273219394150
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Happy_BaseParts_v2_6
+      rect:
+        serializedVersion: 2
+        x: 1066
+        y: 506
+        width: 81
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9eb74824b6ea050a0800000000000000
+      internalID: -6894819253803516951
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Happy_BaseParts_v2_7
+      rect:
+        serializedVersion: 2
+        x: 1350
+        y: 506
+        width: 81
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f55669df9536c22e0800000000000000
+      internalID: -2149233684004838049
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Happy_BaseParts_v2_8
+      rect:
+        serializedVersion: 2
+        x: 616
+        y: 249
+        width: 461
+        height: 190
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ec34dae7afd8a89f0800000000000000
+      internalID: -465403504472800306
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Happy_BaseParts_v2_9
+      rect:
+        serializedVersion: 2
+        x: 1116
+        y: 434
+        width: 48
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 99cb862c310d4a240800000000000000
+      internalID: 4802191885968391321
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Happy_BaseParts_v2_10
+      rect:
+        serializedVersion: 2
+        x: 1327
+        y: 434
+        width: 48
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8ac7415c869d7ef50800000000000000
+      internalID: 6910731197229595816
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Happy_BaseParts_v2_11
+      rect:
+        serializedVersion: 2
+        x: 81
+        y: 299
+        width: 223
+        height: 114
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ff407823e3bcb9320800000000000000
+      internalID: 2565867880713749759
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Happy_BaseParts_v2_12
+      rect:
+        serializedVersion: 2
+        x: 326
+        y: 293
+        width: 210
+        height: 121
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a593e955fb5edf6e0800000000000000
+      internalID: -1802031665940383398
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Happy_BaseParts_v2_13
+      rect:
+        serializedVersion: 2
+        x: 63
+        y: 65
+        width: 264
+        height: 176
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: db1e568a74e91e750800000000000000
+      internalID: 6332516581664743869
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Happy_BaseParts_v2_14
+      rect:
+        serializedVersion: 2
+        x: 351
+        y: 58
+        width: 254
+        height: 177
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 870aecf74f19fbf50800000000000000
+      internalID: 6899393633457184888
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Happy_BaseParts_v2_15
+      rect:
+        serializedVersion: 2
+        x: 717
+        y: 122
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bba779c79247472c0800000000000000
+      internalID: -4434792011520312645
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Happy_BaseParts_v2_16
+      rect:
+        serializedVersion: 2
+        x: 723
+        y: 74
+        width: 694
+        height: 97
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: eb112bd962b5e6ba0800000000000000
+      internalID: -6093833024373124674
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Happy_BaseParts_v2_17
+      rect:
+        serializedVersion: 2
+        x: 1419
+        y: 120
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cfbd4f186766c3f80800000000000000
+      internalID: -8125506968510735364
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Happy_BaseParts_v2_18
+      rect:
+        serializedVersion: 2
+        x: 717
+        y: 112
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5eac55ce08600ad80800000000000000
+      internalID: -8241580167297381659
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Happy_BaseParts_v2_19
+      rect:
+        serializedVersion: 2
+        x: 1419
+        y: 112
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1ffd3ce88e6925050800000000000000
+      internalID: 5787854396696289265
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Happy_BaseParts_v2_0: -655685345275475957
+      Happy_BaseParts_v2_1: 1747752108207600012
+      Happy_BaseParts_v2_10: 6910731197229595816
+      Happy_BaseParts_v2_11: 2565867880713749759
+      Happy_BaseParts_v2_12: -1802031665940383398
+      Happy_BaseParts_v2_13: 6332516581664743869
+      Happy_BaseParts_v2_14: 6899393633457184888
+      Happy_BaseParts_v2_15: -4434792011520312645
+      Happy_BaseParts_v2_16: -6093833024373124674
+      Happy_BaseParts_v2_17: -8125506968510735364
+      Happy_BaseParts_v2_18: -8241580167297381659
+      Happy_BaseParts_v2_19: 5787854396696289265
+      Happy_BaseParts_v2_2: -9053136017835382024
+      Happy_BaseParts_v2_3: -753103932224997759
+      Happy_BaseParts_v2_4: 7277249053070752513
+      Happy_BaseParts_v2_5: 3872409273219394150
+      Happy_BaseParts_v2_6: -6894819253803516951
+      Happy_BaseParts_v2_7: -2149233684004838049
+      Happy_BaseParts_v2_8: -465403504472800306
+      Happy_BaseParts_v2_9: 4802191885968391321
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

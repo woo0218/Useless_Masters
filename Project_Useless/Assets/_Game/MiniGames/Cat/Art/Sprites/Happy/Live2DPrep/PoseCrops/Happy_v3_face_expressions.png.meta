@@ -1,0 +1,2080 @@
+fileFormatVersion: 2
+guid: 1531e804c251e4d7d9a2db6431bc8cb1
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -972893625845981964
+    second: Happy_v3_face_expressions_0
+  - first:
+      213: 3569089833120166021
+    second: Happy_v3_face_expressions_1
+  - first:
+      213: 8712123372769562967
+    second: Happy_v3_face_expressions_2
+  - first:
+      213: 2882754394113953287
+    second: Happy_v3_face_expressions_3
+  - first:
+      213: 8804528849458674559
+    second: Happy_v3_face_expressions_4
+  - first:
+      213: 8272594433359412918
+    second: Happy_v3_face_expressions_5
+  - first:
+      213: 4325517322065523298
+    second: Happy_v3_face_expressions_6
+  - first:
+      213: 7751979744977264627
+    second: Happy_v3_face_expressions_7
+  - first:
+      213: 1525443293908453787
+    second: Happy_v3_face_expressions_8
+  - first:
+      213: 3144586683640545420
+    second: Happy_v3_face_expressions_9
+  - first:
+      213: 9065110332443793674
+    second: Happy_v3_face_expressions_10
+  - first:
+      213: 7715164075856292492
+    second: Happy_v3_face_expressions_11
+  - first:
+      213: -7150094977725722113
+    second: Happy_v3_face_expressions_12
+  - first:
+      213: 9180188133747668616
+    second: Happy_v3_face_expressions_13
+  - first:
+      213: 3357091369836008893
+    second: Happy_v3_face_expressions_14
+  - first:
+      213: 2244176956702028194
+    second: Happy_v3_face_expressions_15
+  - first:
+      213: 5142980189372185298
+    second: Happy_v3_face_expressions_16
+  - first:
+      213: -1860616179231865741
+    second: Happy_v3_face_expressions_17
+  - first:
+      213: -6314884288627211992
+    second: Happy_v3_face_expressions_18
+  - first:
+      213: 7162745891367774944
+    second: Happy_v3_face_expressions_19
+  - first:
+      213: -599790962287539392
+    second: Happy_v3_face_expressions_20
+  - first:
+      213: -3100706111432778573
+    second: Happy_v3_face_expressions_21
+  - first:
+      213: -4035914136411637012
+    second: Happy_v3_face_expressions_22
+  - first:
+      213: -790050680263015986
+    second: Happy_v3_face_expressions_23
+  - first:
+      213: 1833817481890361390
+    second: Happy_v3_face_expressions_24
+  - first:
+      213: 5982696514514873902
+    second: Happy_v3_face_expressions_25
+  - first:
+      213: -1960275300853091324
+    second: Happy_v3_face_expressions_26
+  - first:
+      213: 6038538416998908036
+    second: Happy_v3_face_expressions_27
+  - first:
+      213: 7018740589878708492
+    second: Happy_v3_face_expressions_28
+  - first:
+      213: 4392782959467924861
+    second: Happy_v3_face_expressions_29
+  - first:
+      213: 1923359822481639176
+    second: Happy_v3_face_expressions_30
+  - first:
+      213: -2839976881157615057
+    second: Happy_v3_face_expressions_31
+  - first:
+      213: 4314446859266801451
+    second: Happy_v3_face_expressions_32
+  - first:
+      213: 5581579413667560311
+    second: Happy_v3_face_expressions_33
+  - first:
+      213: 7432239125950459715
+    second: Happy_v3_face_expressions_34
+  - first:
+      213: -4185699811011886375
+    second: Happy_v3_face_expressions_35
+  - first:
+      213: -5343081244211054147
+    second: Happy_v3_face_expressions_36
+  - first:
+      213: -1284326264712479482
+    second: Happy_v3_face_expressions_37
+  - first:
+      213: 5999026657653499502
+    second: Happy_v3_face_expressions_38
+  - first:
+      213: 5314171276889594230
+    second: Happy_v3_face_expressions_39
+  - first:
+      213: -7367837932485925568
+    second: Happy_v3_face_expressions_40
+  - first:
+      213: 8717535866500057184
+    second: Happy_v3_face_expressions_41
+  - first:
+      213: -5519403720194680343
+    second: Happy_v3_face_expressions_42
+  - first:
+      213: -1806739403353725113
+    second: Happy_v3_face_expressions_43
+  - first:
+      213: -2217045418795413152
+    second: Happy_v3_face_expressions_44
+  - first:
+      213: -1987520752062957857
+    second: Happy_v3_face_expressions_45
+  - first:
+      213: -8120722584582871108
+    second: Happy_v3_face_expressions_46
+  - first:
+      213: -2426634551139952727
+    second: Happy_v3_face_expressions_47
+  - first:
+      213: 8541616829743406177
+    second: Happy_v3_face_expressions_48
+  - first:
+      213: 7933997564412073272
+    second: Happy_v3_face_expressions_49
+  - first:
+      213: 6429552948203718103
+    second: Happy_v3_face_expressions_50
+  - first:
+      213: -6492298242319576178
+    second: Happy_v3_face_expressions_51
+  - first:
+      213: 2898609971038227863
+    second: Happy_v3_face_expressions_52
+  - first:
+      213: 7170421604866123081
+    second: Happy_v3_face_expressions_53
+  - first:
+      213: 4981903642905351196
+    second: Happy_v3_face_expressions_54
+  - first:
+      213: 2139578705290373988
+    second: Happy_v3_face_expressions_55
+  - first:
+      213: 4744037729733429719
+    second: Happy_v3_face_expressions_56
+  - first:
+      213: 5092863350318951776
+    second: Happy_v3_face_expressions_57
+  - first:
+      213: 728023933482833522
+    second: Happy_v3_face_expressions_58
+  - first:
+      213: 8669640487461547220
+    second: Happy_v3_face_expressions_59
+  - first:
+      213: 4381760545842309932
+    second: Happy_v3_face_expressions_60
+  - first:
+      213: 8122055377569795889
+    second: Happy_v3_face_expressions_61
+  - first:
+      213: -6369953197838224083
+    second: Happy_v3_face_expressions_62
+  - first:
+      213: -6835180415301036726
+    second: Happy_v3_face_expressions_63
+  - first:
+      213: -678049646694296861
+    second: Happy_v3_face_expressions_64
+  - first:
+      213: -9148241593328369219
+    second: Happy_v3_face_expressions_65
+  - first:
+      213: -3072792955853295386
+    second: Happy_v3_face_expressions_66
+  - first:
+      213: 700287356852889080
+    second: Happy_v3_face_expressions_67
+  - first:
+      213: 8090502881656074478
+    second: Happy_v3_face_expressions_68
+  - first:
+      213: -8330491931349782369
+    second: Happy_v3_face_expressions_69
+  - first:
+      213: -8707582600957728780
+    second: Happy_v3_face_expressions_70
+  - first:
+      213: 3273784037399722772
+    second: Happy_v3_face_expressions_71
+  - first:
+      213: -7721207582789385065
+    second: Happy_v3_face_expressions_72
+  - first:
+      213: -2330450083144939210
+    second: Happy_v3_face_expressions_73
+  - first:
+      213: -8859814470917837372
+    second: Happy_v3_face_expressions_74
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 1
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 180
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Happy_v3_face_expressions_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 150
+        width: 13
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4fc5533e6669f72f0800000000000000
+      internalID: -972893625845981964
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Happy_v3_face_expressions_1
+      rect:
+        serializedVersion: 2
+        x: 4
+        y: 0
+        width: 901
+        height: 157
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 580f59a1b44f78130800000000000000
+      internalID: 3569089833120166021
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Happy_v3_face_expressions_2
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 124
+        width: 13
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 751de497c0ea7e870800000000000000
+      internalID: 8712123372769562967
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Happy_v3_face_expressions_3
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 98
+        width: 13
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 70ecbd319d9910820800000000000000
+      internalID: 2882754394113953287
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Happy_v3_face_expressions_4
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 71
+        width: 13
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f7bb9a61758ff2a70800000000000000
+      internalID: 8804528849458674559
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Happy_v3_face_expressions_5
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 19
+        width: 13
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6bef24b9ec82ec270800000000000000
+      internalID: 8272594433359412918
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Happy_v3_face_expressions_6
+      rect:
+        serializedVersion: 2
+        x: 12
+        y: 6
+        width: 14
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 262b38b3613570c30800000000000000
+      internalID: 4325517322065523298
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Happy_v3_face_expressions_7
+      rect:
+        serializedVersion: 2
+        x: 38
+        y: 6
+        width: 14
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3ff946d9180949b60800000000000000
+      internalID: 7751979744977264627
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Happy_v3_face_expressions_8
+      rect:
+        serializedVersion: 2
+        x: 63
+        y: 6
+        width: 14
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b994a6af7967b2510800000000000000
+      internalID: 1525443293908453787
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Happy_v3_face_expressions_9
+      rect:
+        serializedVersion: 2
+        x: 89
+        y: 6
+        width: 14
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c8081d39de0d3ab20800000000000000
+      internalID: 3144586683640545420
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Happy_v3_face_expressions_10
+      rect:
+        serializedVersion: 2
+        x: 115
+        y: 6
+        width: 14
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a09190f71ddbdcd70800000000000000
+      internalID: 9065110332443793674
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Happy_v3_face_expressions_11
+      rect:
+        serializedVersion: 2
+        x: 141
+        y: 6
+        width: 13
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c8ae44da9d4c11b60800000000000000
+      internalID: 7715164075856292492
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Happy_v3_face_expressions_12
+      rect:
+        serializedVersion: 2
+        x: 166
+        y: 6
+        width: 14
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ff19a562082c5cc90800000000000000
+      internalID: -7150094977725722113
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Happy_v3_face_expressions_13
+      rect:
+        serializedVersion: 2
+        x: 192
+        y: 6
+        width: 14
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 886394b0874966f70800000000000000
+      internalID: 9180188133747668616
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Happy_v3_face_expressions_14
+      rect:
+        serializedVersion: 2
+        x: 217
+        y: 6
+        width: 14
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: db5da9170d8c69e20800000000000000
+      internalID: 3357091369836008893
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Happy_v3_face_expressions_15
+      rect:
+        serializedVersion: 2
+        x: 243
+        y: 6
+        width: 14
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2a1775d4d0be42f10800000000000000
+      internalID: 2244176956702028194
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Happy_v3_face_expressions_16
+      rect:
+        serializedVersion: 2
+        x: 281
+        y: 6
+        width: 13
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2da766acb398f5740800000000000000
+      internalID: 5142980189372185298
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Happy_v3_face_expressions_17
+      rect:
+        serializedVersion: 2
+        x: 306
+        y: 6
+        width: 14
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3744a856173cd26e0800000000000000
+      internalID: -1860616179231865741
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Happy_v3_face_expressions_18
+      rect:
+        serializedVersion: 2
+        x: 331
+        y: 6
+        width: 14
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8210eaa72360d58a0800000000000000
+      internalID: -6314884288627211992
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Happy_v3_face_expressions_19
+      rect:
+        serializedVersion: 2
+        x: 357
+        y: 6
+        width: 13
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0ea6d57307f276360800000000000000
+      internalID: 7162745891367774944
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Happy_v3_face_expressions_20
+      rect:
+        serializedVersion: 2
+        x: 382
+        y: 6
+        width: 14
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 04b8c513c4d1da7f0800000000000000
+      internalID: -599790962287539392
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Happy_v3_face_expressions_21
+      rect:
+        serializedVersion: 2
+        x: 407
+        y: 6
+        width: 14
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3bc9a2b483418f4d0800000000000000
+      internalID: -3100706111432778573
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Happy_v3_face_expressions_22
+      rect:
+        serializedVersion: 2
+        x: 433
+        y: 6
+        width: 14
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ceaf433e97d8df7c0800000000000000
+      internalID: -4035914136411637012
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Happy_v3_face_expressions_23
+      rect:
+        serializedVersion: 2
+        x: 459
+        y: 6
+        width: 13
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ec10e58971d2905f0800000000000000
+      internalID: -790050680263015986
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Happy_v3_face_expressions_24
+      rect:
+        serializedVersion: 2
+        x: 484
+        y: 6
+        width: 13
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e20f9f6a847037910800000000000000
+      internalID: 1833817481890361390
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Happy_v3_face_expressions_25
+      rect:
+        serializedVersion: 2
+        x: 509
+        y: 6
+        width: 14
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e2e60a248cec60350800000000000000
+      internalID: 5982696514514873902
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Happy_v3_face_expressions_26
+      rect:
+        serializedVersion: 2
+        x: 535
+        y: 6
+        width: 13
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 404fda6fff3bbc4e0800000000000000
+      internalID: -1960275300853091324
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Happy_v3_face_expressions_27
+      rect:
+        serializedVersion: 2
+        x: 560
+        y: 6
+        width: 14
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 48005cb52b23dc350800000000000000
+      internalID: 6038538416998908036
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Happy_v3_face_expressions_28
+      rect:
+        serializedVersion: 2
+        x: 598
+        y: 6
+        width: 14
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c09065e2163976160800000000000000
+      internalID: 7018740589878708492
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Happy_v3_face_expressions_29
+      rect:
+        serializedVersion: 2
+        x: 624
+        y: 6
+        width: 14
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d7d8972e3dc46fc30800000000000000
+      internalID: 4392782959467924861
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Happy_v3_face_expressions_30
+      rect:
+        serializedVersion: 2
+        x: 649
+        y: 6
+        width: 14
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 807c642719521ba10800000000000000
+      internalID: 1923359822481639176
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Happy_v3_face_expressions_31
+      rect:
+        serializedVersion: 2
+        x: 674
+        y: 6
+        width: 14
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f22574cc2106698d0800000000000000
+      internalID: -2839976881157615057
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Happy_v3_face_expressions_32
+      rect:
+        serializedVersion: 2
+        x: 699
+        y: 6
+        width: 14
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b2fb5e04f8effdb30800000000000000
+      internalID: 4314446859266801451
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Happy_v3_face_expressions_33
+      rect:
+        serializedVersion: 2
+        x: 725
+        y: 6
+        width: 14
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 77bb94d77e0c57d40800000000000000
+      internalID: 5581579413667560311
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Happy_v3_face_expressions_34
+      rect:
+        serializedVersion: 2
+        x: 750
+        y: 6
+        width: 14
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 34f690c7b1e942760800000000000000
+      internalID: 7432239125950459715
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Happy_v3_face_expressions_35
+      rect:
+        serializedVersion: 2
+        x: 775
+        y: 6
+        width: 14
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9d2873cd23869e5c0800000000000000
+      internalID: -4185699811011886375
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Happy_v3_face_expressions_36
+      rect:
+        serializedVersion: 2
+        x: 801
+        y: 6
+        width: 14
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: db97fb0daef89d5b0800000000000000
+      internalID: -5343081244211054147
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Happy_v3_face_expressions_37
+      rect:
+        serializedVersion: 2
+        x: 826
+        y: 6
+        width: 14
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 60dbb1021182d2ee0800000000000000
+      internalID: -1284326264712479482
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Happy_v3_face_expressions_38
+      rect:
+        serializedVersion: 2
+        x: 877
+        y: 6
+        width: 14
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e66298ff5f2d04350800000000000000
+      internalID: 5999026657653499502
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Happy_v3_face_expressions_39
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 13
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6799692ee9abfb940800000000000000
+      internalID: 5314171276889594230
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Happy_v3_face_expressions_40
+      rect:
+        serializedVersion: 2
+        x: 25
+        y: 0
+        width: 14
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0452787df6e20c990800000000000000
+      internalID: -7367837932485925568
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Happy_v3_face_expressions_41
+      rect:
+        serializedVersion: 2
+        x: 50
+        y: 0
+        width: 14
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 068867fdea8eaf870800000000000000
+      internalID: 8717535866500057184
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Happy_v3_face_expressions_42
+      rect:
+        serializedVersion: 2
+        x: 76
+        y: 0
+        width: 14
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9e993dd3f832763b0800000000000000
+      internalID: -5519403720194680343
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Happy_v3_face_expressions_43
+      rect:
+        serializedVersion: 2
+        x: 102
+        y: 0
+        width: 14
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 747666dc51c2de6e0800000000000000
+      internalID: -1806739403353725113
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Happy_v3_face_expressions_44
+      rect:
+        serializedVersion: 2
+        x: 128
+        y: 0
+        width: 13
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 061dac120f87b31e0800000000000000
+      internalID: -2217045418795413152
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Happy_v3_face_expressions_45
+      rect:
+        serializedVersion: 2
+        x: 153
+        y: 0
+        width: 14
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fd6f1950868ea64e0800000000000000
+      internalID: -1987520752062957857
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Happy_v3_face_expressions_46
+      rect:
+        serializedVersion: 2
+        x: 179
+        y: 0
+        width: 14
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cb72272b5d56d4f80800000000000000
+      internalID: -8120722584582871108
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Happy_v3_face_expressions_47
+      rect:
+        serializedVersion: 2
+        x: 205
+        y: 0
+        width: 13
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9a71d9b8bbcd25ed0800000000000000
+      internalID: -2426634551139952727
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Happy_v3_face_expressions_48
+      rect:
+        serializedVersion: 2
+        x: 230
+        y: 0
+        width: 14
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 16c9a50504be98670800000000000000
+      internalID: 8541616829743406177
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Happy_v3_face_expressions_49
+      rect:
+        serializedVersion: 2
+        x: 256
+        y: 1
+        width: 13
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 835989bafb83b1e60800000000000000
+      internalID: 7933997564412073272
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Happy_v3_face_expressions_50
+      rect:
+        serializedVersion: 2
+        x: 269
+        y: 0
+        width: 13
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7d58f36575c5a3950800000000000000
+      internalID: 6429552948203718103
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Happy_v3_face_expressions_51
+      rect:
+        serializedVersion: 2
+        x: 293
+        y: 0
+        width: 12
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e8316a27529b6e5a0800000000000000
+      internalID: -6492298242319576178
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Happy_v3_face_expressions_52
+      rect:
+        serializedVersion: 2
+        x: 319
+        y: 0
+        width: 13
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 79d8322496ee93820800000000000000
+      internalID: 2898609971038227863
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Happy_v3_face_expressions_53
+      rect:
+        serializedVersion: 2
+        x: 344
+        y: 0
+        width: 14
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 945e4d78574728360800000000000000
+      internalID: 7170421604866123081
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Happy_v3_face_expressions_54
+      rect:
+        serializedVersion: 2
+        x: 369
+        y: 0
+        width: 11
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c14199cc7f6432540800000000000000
+      internalID: 4981903642905351196
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Happy_v3_face_expressions_55
+      rect:
+        serializedVersion: 2
+        x: 395
+        y: 0
+        width: 9
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 46ba2d91f7f41bd10800000000000000
+      internalID: 2139578705290373988
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Happy_v3_face_expressions_56
+      rect:
+        serializedVersion: 2
+        x: 420
+        y: 0
+        width: 14
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7d9cfc12e2536d140800000000000000
+      internalID: 4744037729733429719
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Happy_v3_face_expressions_57
+      rect:
+        serializedVersion: 2
+        x: 446
+        y: 0
+        width: 13
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 06ded55eb3c7da640800000000000000
+      internalID: 5092863350318951776
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Happy_v3_face_expressions_58
+      rect:
+        serializedVersion: 2
+        x: 471
+        y: 0
+        width: 14
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2761a3709e57a1a00800000000000000
+      internalID: 728023933482833522
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Happy_v3_face_expressions_59
+      rect:
+        serializedVersion: 2
+        x: 496
+        y: 0
+        width: 14
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4dc6d71f610c05870800000000000000
+      internalID: 8669640487461547220
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Happy_v3_face_expressions_60
+      rect:
+        serializedVersion: 2
+        x: 528
+        y: 0
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c2ba0c930042fcc30800000000000000
+      internalID: 4381760545842309932
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Happy_v3_face_expressions_61
+      rect:
+        serializedVersion: 2
+        x: 547
+        y: 0
+        width: 14
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 13f491a555657b070800000000000000
+      internalID: 8122055377569795889
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Happy_v3_face_expressions_62
+      rect:
+        serializedVersion: 2
+        x: 586
+        y: 0
+        width: 14
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d253df6e0516997a0800000000000000
+      internalID: -6369953197838224083
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Happy_v3_face_expressions_63
+      rect:
+        serializedVersion: 2
+        x: 611
+        y: 0
+        width: 14
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a45564a60af8421a0800000000000000
+      internalID: -6835180415301036726
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Happy_v3_face_expressions_64
+      rect:
+        serializedVersion: 2
+        x: 636
+        y: 0
+        width: 14
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3e215b450751796f0800000000000000
+      internalID: -678049646694296861
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Happy_v3_face_expressions_65
+      rect:
+        serializedVersion: 2
+        x: 661
+        y: 0
+        width: 14
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: db185368dbaea0180800000000000000
+      internalID: -9148241593328369219
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Happy_v3_face_expressions_66
+      rect:
+        serializedVersion: 2
+        x: 712
+        y: 0
+        width: 14
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6e0ba06461f3b55d0800000000000000
+      internalID: -3072792955853295386
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Happy_v3_face_expressions_67
+      rect:
+        serializedVersion: 2
+        x: 738
+        y: 0
+        width: 13
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8f5e9e904abe7b900800000000000000
+      internalID: 700287356852889080
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Happy_v3_face_expressions_68
+      rect:
+        serializedVersion: 2
+        x: 763
+        y: 0
+        width: 13
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ee0726b618d374070800000000000000
+      internalID: 8090502881656074478
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Happy_v3_face_expressions_69
+      rect:
+        serializedVersion: 2
+        x: 788
+        y: 0
+        width: 14
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f9073aba9b5246c80800000000000000
+      internalID: -8330491931349782369
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Happy_v3_face_expressions_70
+      rect:
+        serializedVersion: 2
+        x: 814
+        y: 0
+        width: 13
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4f7ea8952c3782780800000000000000
+      internalID: -8707582600957728780
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Happy_v3_face_expressions_71
+      rect:
+        serializedVersion: 2
+        x: 839
+        y: 0
+        width: 14
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 41bfd8c9c31de6d20800000000000000
+      internalID: 3273784037399722772
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Happy_v3_face_expressions_72
+      rect:
+        serializedVersion: 2
+        x: 851
+        y: 6
+        width: 14
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 79449c6bc92c8d490800000000000000
+      internalID: -7721207582789385065
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Happy_v3_face_expressions_73
+      rect:
+        serializedVersion: 2
+        x: 867
+        y: 0
+        width: 11
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 639cd532ff398afd0800000000000000
+      internalID: -2330450083144939210
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Happy_v3_face_expressions_74
+      rect:
+        serializedVersion: 2
+        x: 889
+        y: 0
+        width: 14
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4cda3151ead9b0580800000000000000
+      internalID: -8859814470917837372
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Happy_v3_face_expressions_0: -972893625845981964
+      Happy_v3_face_expressions_1: 3569089833120166021
+      Happy_v3_face_expressions_10: 9065110332443793674
+      Happy_v3_face_expressions_11: 7715164075856292492
+      Happy_v3_face_expressions_12: -7150094977725722113
+      Happy_v3_face_expressions_13: 9180188133747668616
+      Happy_v3_face_expressions_14: 3357091369836008893
+      Happy_v3_face_expressions_15: 2244176956702028194
+      Happy_v3_face_expressions_16: 5142980189372185298
+      Happy_v3_face_expressions_17: -1860616179231865741
+      Happy_v3_face_expressions_18: -6314884288627211992
+      Happy_v3_face_expressions_19: 7162745891367774944
+      Happy_v3_face_expressions_2: 8712123372769562967
+      Happy_v3_face_expressions_20: -599790962287539392
+      Happy_v3_face_expressions_21: -3100706111432778573
+      Happy_v3_face_expressions_22: -4035914136411637012
+      Happy_v3_face_expressions_23: -790050680263015986
+      Happy_v3_face_expressions_24: 1833817481890361390
+      Happy_v3_face_expressions_25: 5982696514514873902
+      Happy_v3_face_expressions_26: -1960275300853091324
+      Happy_v3_face_expressions_27: 6038538416998908036
+      Happy_v3_face_expressions_28: 7018740589878708492
+      Happy_v3_face_expressions_29: 4392782959467924861
+      Happy_v3_face_expressions_3: 2882754394113953287
+      Happy_v3_face_expressions_30: 1923359822481639176
+      Happy_v3_face_expressions_31: -2839976881157615057
+      Happy_v3_face_expressions_32: 4314446859266801451
+      Happy_v3_face_expressions_33: 5581579413667560311
+      Happy_v3_face_expressions_34: 7432239125950459715
+      Happy_v3_face_expressions_35: -4185699811011886375
+      Happy_v3_face_expressions_36: -5343081244211054147
+      Happy_v3_face_expressions_37: -1284326264712479482
+      Happy_v3_face_expressions_38: 5999026657653499502
+      Happy_v3_face_expressions_39: 5314171276889594230
+      Happy_v3_face_expressions_4: 8804528849458674559
+      Happy_v3_face_expressions_40: -7367837932485925568
+      Happy_v3_face_expressions_41: 8717535866500057184
+      Happy_v3_face_expressions_42: -5519403720194680343
+      Happy_v3_face_expressions_43: -1806739403353725113
+      Happy_v3_face_expressions_44: -2217045418795413152
+      Happy_v3_face_expressions_45: -1987520752062957857
+      Happy_v3_face_expressions_46: -8120722584582871108
+      Happy_v3_face_expressions_47: -2426634551139952727
+      Happy_v3_face_expressions_48: 8541616829743406177
+      Happy_v3_face_expressions_49: 7933997564412073272
+      Happy_v3_face_expressions_5: 8272594433359412918
+      Happy_v3_face_expressions_50: 6429552948203718103
+      Happy_v3_face_expressions_51: -6492298242319576178
+      Happy_v3_face_expressions_52: 2898609971038227863
+      Happy_v3_face_expressions_53: 7170421604866123081
+      Happy_v3_face_expressions_54: 4981903642905351196
+      Happy_v3_face_expressions_55: 2139578705290373988
+      Happy_v3_face_expressions_56: 4744037729733429719
+      Happy_v3_face_expressions_57: 5092863350318951776
+      Happy_v3_face_expressions_58: 728023933482833522
+      Happy_v3_face_expressions_59: 8669640487461547220
+      Happy_v3_face_expressions_6: 4325517322065523298
+      Happy_v3_face_expressions_60: 4381760545842309932
+      Happy_v3_face_expressions_61: 8122055377569795889
+      Happy_v3_face_expressions_62: -6369953197838224083
+      Happy_v3_face_expressions_63: -6835180415301036726
+      Happy_v3_face_expressions_64: -678049646694296861
+      Happy_v3_face_expressions_65: -9148241593328369219
+      Happy_v3_face_expressions_66: -3072792955853295386
+      Happy_v3_face_expressions_67: 700287356852889080
+      Happy_v3_face_expressions_68: 8090502881656074478
+      Happy_v3_face_expressions_69: -8330491931349782369
+      Happy_v3_face_expressions_7: 7751979744977264627
+      Happy_v3_face_expressions_70: -8707582600957728780
+      Happy_v3_face_expressions_71: 3273784037399722772
+      Happy_v3_face_expressions_72: -7721207582789385065
+      Happy_v3_face_expressions_73: -2330450083144939210
+      Happy_v3_face_expressions_74: -8859814470917837372
+      Happy_v3_face_expressions_8: 1525443293908453787
+      Happy_v3_face_expressions_9: 3144586683640545420
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

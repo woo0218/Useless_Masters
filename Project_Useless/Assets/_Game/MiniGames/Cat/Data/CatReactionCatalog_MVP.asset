@@ -1,0 +1,135 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: c28cfa58da1ea40ed8913b52ac302b8a, type: 3}
+  m_Name: CatReactionCatalog_MVP
+  m_EditorClassIdentifier: Assembly-CSharp::UselessMasters.MiniGames.Cat.CatReactionCatalogSO
+  reactions:
+  - reactionId: first_purr
+    displayName: "\uCCAB \uACE8\uACE8\uC1A1"
+    catId: common
+    conditionType: 0
+    bodyPart: 0
+    threshold: 0
+    rewardType: 0
+    firstUnlockText: "\uACE8\uACE8..."
+  - reactionId: chin_smile
+    displayName: "\uD131\uBC11 \uBBF8\uC18C"
+    catId: common
+    conditionType: 1
+    bodyPart: 1
+    threshold: 3
+    rewardType: 0
+    firstUnlockText: "\uC0C8 \uBC18\uC751 \uBC1C\uACAC!"
+  - reactionId: head_nod
+    displayName: "\uBA38\uB9AC \uAFB8\uBC85"
+    catId: common
+    conditionType: 1
+    bodyPart: 2
+    threshold: 2
+    rewardType: 0
+    firstUnlockText: "\uC0C8 \uBC18\uC751 \uBC1C\uACAC!"
+  - reactionId: back_stretch
+    displayName: "\uB4F1 \uCB49 \uD3B4\uAE30"
+    catId: common
+    conditionType: 1
+    bodyPart: 3
+    threshold: 2
+    rewardType: 0
+    firstUnlockText: "\uC0C8 \uBC18\uC751 \uBC1C\uACAC!"
+  - reactionId: perfect_grain
+    displayName: "\uC644\uBCBD\uD55C \uACB0 \uBC29\uD5A5"
+    catId: common
+    conditionType: 1
+    bodyPart: 3
+    threshold: 4
+    rewardType: 1
+    firstUnlockText: "\uC0C8 \uBC18\uC751 \uBC1C\uACAC!"
+  - reactionId: belly_allow_06
+    displayName: "\uBC30 \uD5C8\uB77D 0.6\uCD08"
+    catId: common
+    conditionType: 2
+    bodyPart: 4
+    threshold: 0
+    rewardType: 1
+    firstUnlockText: "\uC0C8 \uBC18\uC751 \uBC1C\uACAC!"
+  - reactionId: belly_ticklish
+    displayName: "\uAC04\uC9C0\uB7EC\uC6B4 \uBC30"
+    catId: common
+    conditionType: 1
+    bodyPart: 4
+    threshold: 0.6
+    rewardType: 0
+    firstUnlockText: "\uC557..."
+  - reactionId: belly_kick
+    displayName: "\uB4B7\uBC1C \uD321\uD321"
+    catId: common
+    conditionType: 3
+    bodyPart: 4
+    threshold: 2.5
+    rewardType: 3
+    firstUnlockText: "\uC190\uC774 \uC0AC\uB77C\uC84C\uC2B5\uB2C8\uB2E4"
+  - reactionId: ear_twitch
+    displayName: "\uADC0 \uC6C0\uCC14"
+    catId: common
+    conditionType: 2
+    bodyPart: 5
+    threshold: 0.2
+    rewardType: 0
+    firstUnlockText: '?'
+  - reactionId: tail_flick
+    displayName: "\uAF2C\uB9AC \uD719"
+    catId: common
+    conditionType: 2
+    bodyPart: 6
+    threshold: 0.2
+    rewardType: 0
+    firstUnlockText: "\uC0C8 \uBC18\uC751 \uBC1C\uACAC!"
+  - reactionId: tail_lookback
+    displayName: "\uB4A4\uB3CC\uC544\uBCF4\uAE30"
+    catId: common
+    conditionType: 4
+    bodyPart: 6
+    threshold: 1
+    rewardType: 0
+    firstUnlockText: "\uAF2C\uB9AC\uB294 \uD611\uC0C1 \uB300\uC0C1\uC774 \uC544\uB2D9\uB2C8\uB2E4"
+  - reactionId: front_paw_touch
+    displayName: "\uBC1C \uC0B4\uC9DD \uB9E1\uAE30\uAE30"
+    catId: common
+    conditionType: 1
+    bodyPart: 7
+    threshold: 0.8
+    rewardType: 0
+    firstUnlockText: "\uC0C8 \uBC18\uC751 \uBC1C\uACAC!"
+  - reactionId: back_paw_twitch
+    displayName: "\uBC1C\uB05D \uC6C0\uCC14"
+    catId: common
+    conditionType: 2
+    bodyPart: 8
+    threshold: 0.3
+    rewardType: 0
+    firstUnlockText: "\uC557..."
+  - reactionId: back_paw_ticklish
+    displayName: "\uAC04\uC9C0\uB7EC\uC6B4 \uB4B7\uBC1C"
+    catId: common
+    conditionType: 1
+    bodyPart: 8
+    threshold: 0.8
+    rewardType: 0
+    firstUnlockText: "\uC557..."
+  - reactionId: happy_welcome
+    displayName: "\uD574\uD53C\uC758 \uD658\uC601"
+    catId: happy
+    conditionType: 0
+    bodyPart: 0
+    threshold: 0
+    rewardType: 0
+    firstUnlockText: "\uC0C8 \uBC18\uC751 \uBC1C\uACAC!"

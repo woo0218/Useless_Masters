@@ -1,0 +1,2418 @@
+fileFormatVersion: 2
+guid: 08ff51ed923c24a33800f943ac431a77
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 5703204753863258952
+    second: Happy_v4_parts_face_clean_alpha_0
+  - first:
+      213: -1307556155811093090
+    second: Happy_v4_parts_face_clean_alpha_1
+  - first:
+      213: -5487211741245887047
+    second: Happy_v4_parts_face_clean_alpha_2
+  - first:
+      213: -5600420435351823601
+    second: Happy_v4_parts_face_clean_alpha_3
+  - first:
+      213: -6526237506996978317
+    second: Happy_v4_parts_face_clean_alpha_4
+  - first:
+      213: -81750589543219248
+    second: Happy_v4_parts_face_clean_alpha_5
+  - first:
+      213: -7437631407305339847
+    second: Happy_v4_parts_face_clean_alpha_6
+  - first:
+      213: 8215284258026335776
+    second: Happy_v4_parts_face_clean_alpha_7
+  - first:
+      213: -7353290246105940988
+    second: Happy_v4_parts_face_clean_alpha_8
+  - first:
+      213: -8998317977068971806
+    second: Happy_v4_parts_face_clean_alpha_9
+  - first:
+      213: 4818225195066147755
+    second: Happy_v4_parts_face_clean_alpha_10
+  - first:
+      213: -3193794502881435801
+    second: Happy_v4_parts_face_clean_alpha_11
+  - first:
+      213: -4511708866376010584
+    second: Happy_v4_parts_face_clean_alpha_12
+  - first:
+      213: 7424718631599793768
+    second: Happy_v4_parts_face_clean_alpha_13
+  - first:
+      213: -7729195588622164953
+    second: Happy_v4_parts_face_clean_alpha_14
+  - first:
+      213: 8656995924807708938
+    second: Happy_v4_parts_face_clean_alpha_15
+  - first:
+      213: -2725432076314339911
+    second: Happy_v4_parts_face_clean_alpha_16
+  - first:
+      213: -3162290315955600391
+    second: Happy_v4_parts_face_clean_alpha_17
+  - first:
+      213: 5191089163054816862
+    second: Happy_v4_parts_face_clean_alpha_18
+  - first:
+      213: 1776655779478799498
+    second: Happy_v4_parts_face_clean_alpha_19
+  - first:
+      213: -6406132307919377690
+    second: Happy_v4_parts_face_clean_alpha_20
+  - first:
+      213: 3871957372291988996
+    second: Happy_v4_parts_face_clean_alpha_21
+  - first:
+      213: -8573687102268068563
+    second: Happy_v4_parts_face_clean_alpha_22
+  - first:
+      213: 377507894313472179
+    second: Happy_v4_parts_face_clean_alpha_23
+  - first:
+      213: 8975870323679752021
+    second: Happy_v4_parts_face_clean_alpha_24
+  - first:
+      213: -7797592296636347338
+    second: Happy_v4_parts_face_clean_alpha_25
+  - first:
+      213: -7269914729385107043
+    second: Happy_v4_parts_face_clean_alpha_26
+  - first:
+      213: 1981054561727328080
+    second: Happy_v4_parts_face_clean_alpha_27
+  - first:
+      213: 1768879288930514522
+    second: Happy_v4_parts_face_clean_alpha_28
+  - first:
+      213: 431413157113747631
+    second: Happy_v4_parts_face_clean_alpha_29
+  - first:
+      213: -2647391720945444319
+    second: Happy_v4_parts_face_clean_alpha_30
+  - first:
+      213: -1506925893277356137
+    second: Happy_v4_parts_face_clean_alpha_31
+  - first:
+      213: -3661597255444066213
+    second: Happy_v4_parts_face_clean_alpha_32
+  - first:
+      213: -8459675826522577426
+    second: Happy_v4_parts_face_clean_alpha_33
+  - first:
+      213: -1709170672973163219
+    second: Happy_v4_parts_face_clean_alpha_34
+  - first:
+      213: 172824976598512509
+    second: Happy_v4_parts_face_clean_alpha_35
+  - first:
+      213: 4273588954142110363
+    second: Happy_v4_parts_face_clean_alpha_36
+  - first:
+      213: -4793576529882811877
+    second: Happy_v4_parts_face_clean_alpha_37
+  - first:
+      213: 3833259063148135968
+    second: Happy_v4_parts_face_clean_alpha_38
+  - first:
+      213: 4622969671209299372
+    second: Happy_v4_parts_face_clean_alpha_39
+  - first:
+      213: -5220421540534199981
+    second: Happy_v4_parts_face_clean_alpha_40
+  - first:
+      213: 8126975082932959247
+    second: Happy_v4_parts_face_clean_alpha_41
+  - first:
+      213: -7234975817410519633
+    second: Happy_v4_parts_face_clean_alpha_42
+  - first:
+      213: -7765144595128714667
+    second: Happy_v4_parts_face_clean_alpha_43
+  - first:
+      213: -2710241837956490926
+    second: Happy_v4_parts_face_clean_alpha_44
+  - first:
+      213: -2199146930405055523
+    second: Happy_v4_parts_face_clean_alpha_45
+  - first:
+      213: 118245681322764964
+    second: Happy_v4_parts_face_clean_alpha_46
+  - first:
+      213: -3254031724175755960
+    second: Happy_v4_parts_face_clean_alpha_47
+  - first:
+      213: -3219474258697193529
+    second: Happy_v4_parts_face_clean_alpha_48
+  - first:
+      213: 1805335722826491088
+    second: Happy_v4_parts_face_clean_alpha_49
+  - first:
+      213: -114388843927122776
+    second: Happy_v4_parts_face_clean_alpha_50
+  - first:
+      213: 5822058935937934976
+    second: Happy_v4_parts_face_clean_alpha_51
+  - first:
+      213: 5063044752635885558
+    second: Happy_v4_parts_face_clean_alpha_52
+  - first:
+      213: 94147085374292588
+    second: Happy_v4_parts_face_clean_alpha_53
+  - first:
+      213: 4699966606890346066
+    second: Happy_v4_parts_face_clean_alpha_54
+  - first:
+      213: -3274144544343456847
+    second: Happy_v4_parts_face_clean_alpha_55
+  - first:
+      213: 2561006176368766466
+    second: Happy_v4_parts_face_clean_alpha_56
+  - first:
+      213: 4805914495532746872
+    second: Happy_v4_parts_face_clean_alpha_57
+  - first:
+      213: -6588150683385438308
+    second: Happy_v4_parts_face_clean_alpha_58
+  - first:
+      213: -5791894178767131953
+    second: Happy_v4_parts_face_clean_alpha_59
+  - first:
+      213: 7392891139324413619
+    second: Happy_v4_parts_face_clean_alpha_60
+  - first:
+      213: -7235094535581970235
+    second: Happy_v4_parts_face_clean_alpha_61
+  - first:
+      213: -7334806244134706457
+    second: Happy_v4_parts_face_clean_alpha_62
+  - first:
+      213: 5027391206411671115
+    second: Happy_v4_parts_face_clean_alpha_63
+  - first:
+      213: 6441981591920455980
+    second: Happy_v4_parts_face_clean_alpha_64
+  - first:
+      213: 7925890450183798400
+    second: Happy_v4_parts_face_clean_alpha_65
+  - first:
+      213: 8425196298105602315
+    second: Happy_v4_parts_face_clean_alpha_66
+  - first:
+      213: 7219217944398002202
+    second: Happy_v4_parts_face_clean_alpha_67
+  - first:
+      213: 5235103435329147714
+    second: Happy_v4_parts_face_clean_alpha_68
+  - first:
+      213: -8211202726777171003
+    second: Happy_v4_parts_face_clean_alpha_69
+  - first:
+      213: -9203548502246312892
+    second: Happy_v4_parts_face_clean_alpha_70
+  - first:
+      213: -2265026523799554719
+    second: Happy_v4_parts_face_clean_alpha_71
+  - first:
+      213: -7517582215780024398
+    second: Happy_v4_parts_face_clean_alpha_72
+  - first:
+      213: -6352499923310483966
+    second: Happy_v4_parts_face_clean_alpha_73
+  - first:
+      213: 4379495173460301891
+    second: Happy_v4_parts_face_clean_alpha_74
+  - first:
+      213: 7353486457538631194
+    second: Happy_v4_parts_face_clean_alpha_75
+  - first:
+      213: -4246331685776492549
+    second: Happy_v4_parts_face_clean_alpha_76
+  - first:
+      213: 1231133470648109105
+    second: Happy_v4_parts_face_clean_alpha_77
+  - first:
+      213: 7967515434539783488
+    second: Happy_v4_parts_face_clean_alpha_78
+  - first:
+      213: -8685443959060462920
+    second: Happy_v4_parts_face_clean_alpha_79
+  - first:
+      213: 2908487387976833096
+    second: Happy_v4_parts_face_clean_alpha_80
+  - first:
+      213: 4618691447692057881
+    second: Happy_v4_parts_face_clean_alpha_81
+  - first:
+      213: -1518908476630277271
+    second: Happy_v4_parts_face_clean_alpha_82
+  - first:
+      213: 7983842395711040688
+    second: Happy_v4_parts_face_clean_alpha_83
+  - first:
+      213: 3613683650585216913
+    second: Happy_v4_parts_face_clean_alpha_84
+  - first:
+      213: 8812653412449509376
+    second: Happy_v4_parts_face_clean_alpha_85
+  - first:
+      213: -5279568065349171639
+    second: Happy_v4_parts_face_clean_alpha_86
+  - first:
+      213: -6410907859243234108
+    second: Happy_v4_parts_face_clean_alpha_87
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Happy_v4_parts_face_clean_alpha_0
+      rect:
+        serializedVersion: 2
+        x: 78
+        y: 858
+        width: 377
+        height: 364
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 843b65bb18ad52f40800000000000000
+      internalID: 5703204753863258952
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Happy_v4_parts_face_clean_alpha_1
+      rect:
+        serializedVersion: 2
+        x: 537
+        y: 1041
+        width: 137
+        height: 170
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e952101aa90aadde0800000000000000
+      internalID: -1307556155811093090
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Happy_v4_parts_face_clean_alpha_2
+      rect:
+        serializedVersion: 2
+        x: 726
+        y: 1039
+        width: 133
+        height: 168
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9bdafab6ef189d3b0800000000000000
+      internalID: -5487211741245887047
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Happy_v4_parts_face_clean_alpha_3
+      rect:
+        serializedVersion: 2
+        x: 913
+        y: 1047
+        width: 123
+        height: 157
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f0b140e494f4742b0800000000000000
+      internalID: -5600420435351823601
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Happy_v4_parts_face_clean_alpha_4
+      rect:
+        serializedVersion: 2
+        x: 1060
+        y: 1064
+        width: 119
+        height: 140
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 37d3d9b90952e65a0800000000000000
+      internalID: -6526237506996978317
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Happy_v4_parts_face_clean_alpha_5
+      rect:
+        serializedVersion: 2
+        x: 537
+        y: 907
+        width: 134
+        height: 107
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0dff81e95409ddef0800000000000000
+      internalID: -81750589543219248
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Happy_v4_parts_face_clean_alpha_6
+      rect:
+        serializedVersion: 2
+        x: 727
+        y: 906
+        width: 133
+        height: 107
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 93cc64d24a938c890800000000000000
+      internalID: -7437631407305339847
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Happy_v4_parts_face_clean_alpha_7
+      rect:
+        serializedVersion: 2
+        x: 900
+        y: 914
+        width: 141
+        height: 87
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 02ea488918d820270800000000000000
+      internalID: 8215284258026335776
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Happy_v4_parts_face_clean_alpha_8
+      rect:
+        serializedVersion: 2
+        x: 1075
+        y: 911
+        width: 142
+        height: 88
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 40cb2860b7dd3f990800000000000000
+      internalID: -7353290246105940988
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Happy_v4_parts_face_clean_alpha_9
+      rect:
+        serializedVersion: 2
+        x: 33
+        y: 728
+        width: 96
+        height: 106
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2e8dac8997d8f1380800000000000000
+      internalID: -8998317977068971806
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Happy_v4_parts_face_clean_alpha_10
+      rect:
+        serializedVersion: 2
+        x: 166
+        y: 722
+        width: 188
+        height: 101
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ba341cf6946cdd240800000000000000
+      internalID: 4818225195066147755
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Happy_v4_parts_face_clean_alpha_11
+      rect:
+        serializedVersion: 2
+        x: 383
+        y: 730
+        width: 96
+        height: 106
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 76f182232dc5da3d0800000000000000
+      internalID: -3193794502881435801
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Happy_v4_parts_face_clean_alpha_12
+      rect:
+        serializedVersion: 2
+        x: 537
+        y: 778
+        width: 89
+        height: 93
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8a47da9a0b03361c0800000000000000
+      internalID: -4511708866376010584
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Happy_v4_parts_face_clean_alpha_13
+      rect:
+        serializedVersion: 2
+        x: 665
+        y: 777
+        width: 89
+        height: 94
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 866eab1f146e90760800000000000000
+      internalID: 7424718631599793768
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Happy_v4_parts_face_clean_alpha_14
+      rect:
+        serializedVersion: 2
+        x: 860
+        y: 792
+        width: 162
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 72cd8ac20916cb490800000000000000
+      internalID: -7729195588622164953
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Happy_v4_parts_face_clean_alpha_15
+      rect:
+        serializedVersion: 2
+        x: 238
+        y: 671
+        width: 51
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a01fa284de3d32870800000000000000
+      internalID: 8656995924807708938
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Happy_v4_parts_face_clean_alpha_16
+      rect:
+        serializedVersion: 2
+        x: 499
+        y: 680
+        width: 22
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9b514df67f15d2ad0800000000000000
+      internalID: -2725432076314339911
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Happy_v4_parts_face_clean_alpha_17
+      rect:
+        serializedVersion: 2
+        x: 533
+        y: 675
+        width: 86
+        height: 84
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9f30fc056b94d14d0800000000000000
+      internalID: -3162290315955600391
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Happy_v4_parts_face_clean_alpha_18
+      rect:
+        serializedVersion: 2
+        x: 668
+        y: 675
+        width: 86
+        height: 85
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e5e134917147a0840800000000000000
+      internalID: 5191089163054816862
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Happy_v4_parts_face_clean_alpha_19
+      rect:
+        serializedVersion: 2
+        x: 870
+        y: 698
+        width: 142
+        height: 51
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a848affa403f7a810800000000000000
+      internalID: 1776655779478799498
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Happy_v4_parts_face_clean_alpha_20
+      rect:
+        serializedVersion: 2
+        x: 764
+        y: 671
+        width: 25
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6eaef4a6b98d817a0800000000000000
+      internalID: -6406132307919377690
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Happy_v4_parts_face_clean_alpha_21
+      rect:
+        serializedVersion: 2
+        x: 116
+        y: 613
+        width: 95
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 40e3be037b4fbb530800000000000000
+      internalID: 3871957372291988996
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Happy_v4_parts_face_clean_alpha_22
+      rect:
+        serializedVersion: 2
+        x: 302
+        y: 612
+        width: 97
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d2da6fd7105240980800000000000000
+      internalID: -8573687102268068563
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Happy_v4_parts_face_clean_alpha_23
+      rect:
+        serializedVersion: 2
+        x: 496
+        y: 620
+        width: 120
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3b0d5740e6d2d3500800000000000000
+      internalID: 377507894313472179
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Happy_v4_parts_face_clean_alpha_24
+      rect:
+        serializedVersion: 2
+        x: 668
+        y: 620
+        width: 120
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 55fe6e0d082b09c70800000000000000
+      internalID: 8975870323679752021
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Happy_v4_parts_face_clean_alpha_25
+      rect:
+        serializedVersion: 2
+        x: 918
+        y: 620
+        width: 46
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 63c0baf9e1369c390800000000000000
+      internalID: -7797592296636347338
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Happy_v4_parts_face_clean_alpha_26
+      rect:
+        serializedVersion: 2
+        x: 48
+        y: 558
+        width: 152
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d91ee9f32131c1b90800000000000000
+      internalID: -7269914729385107043
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Happy_v4_parts_face_clean_alpha_27
+      rect:
+        serializedVersion: 2
+        x: 209
+        y: 555
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 05fac68b0ae1e7b10800000000000000
+      internalID: 1981054561727328080
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Happy_v4_parts_face_clean_alpha_28
+      rect:
+        serializedVersion: 2
+        x: 285
+        y: 554
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a56bf3367525c8810800000000000000
+      internalID: 1768879288930514522
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Happy_v4_parts_face_clean_alpha_29
+      rect:
+        serializedVersion: 2
+        x: 302
+        y: 558
+        width: 140
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fa8d13d0bffacf500800000000000000
+      internalID: 431413157113747631
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Happy_v4_parts_face_clean_alpha_30
+      rect:
+        serializedVersion: 2
+        x: 499
+        y: 546
+        width: 106
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 12a9cbb9143924bd0800000000000000
+      internalID: -2647391720945444319
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Happy_v4_parts_face_clean_alpha_31
+      rect:
+        serializedVersion: 2
+        x: 677
+        y: 545
+        width: 106
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 79f6d5452e2561be0800000000000000
+      internalID: -1506925893277356137
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Happy_v4_parts_face_clean_alpha_32
+      rect:
+        serializedVersion: 2
+        x: 901
+        y: 531
+        width: 81
+        height: 49
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b5016b632b46f2dc0800000000000000
+      internalID: -3661597255444066213
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Happy_v4_parts_face_clean_alpha_33
+      rect:
+        serializedVersion: 2
+        x: 1071
+        y: 510
+        width: 106
+        height: 94
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ee5a92538a1399a80800000000000000
+      internalID: -8459675826522577426
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Happy_v4_parts_face_clean_alpha_34
+      rect:
+        serializedVersion: 2
+        x: 50
+        y: 535
+        width: 145
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d255be8145ec748e0800000000000000
+      internalID: -1709170672973163219
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Happy_v4_parts_face_clean_alpha_35
+      rect:
+        serializedVersion: 2
+        x: 201
+        y: 539
+        width: 7
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d73387a866ff56200800000000000000
+      internalID: 172824976598512509
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Happy_v4_parts_face_clean_alpha_36
+      rect:
+        serializedVersion: 2
+        x: 212
+        y: 542
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b927ca7e286de4b30800000000000000
+      internalID: 4273588954142110363
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Happy_v4_parts_face_clean_alpha_37
+      rect:
+        serializedVersion: 2
+        x: 283
+        y: 541
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b127fa42b8bc97db0800000000000000
+      internalID: -4793576529882811877
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Happy_v4_parts_face_clean_alpha_38
+      rect:
+        serializedVersion: 2
+        x: 293
+        y: 539
+        width: 7
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 026cdf6fec8723530800000000000000
+      internalID: 3833259063148135968
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Happy_v4_parts_face_clean_alpha_39
+      rect:
+        serializedVersion: 2
+        x: 306
+        y: 534
+        width: 136
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cada5d32c66182040800000000000000
+      internalID: 4622969671209299372
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Happy_v4_parts_face_clean_alpha_40
+      rect:
+        serializedVersion: 2
+        x: 74
+        y: 499
+        width: 123
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 35959a294465d87b0800000000000000
+      internalID: -5220421540534199981
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Happy_v4_parts_face_clean_alpha_41
+      rect:
+        serializedVersion: 2
+        x: 206
+        y: 530
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f087ba487c0d8c070800000000000000
+      internalID: 8126975082932959247
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Happy_v4_parts_face_clean_alpha_42
+      rect:
+        serializedVersion: 2
+        x: 289
+        y: 530
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fad54bc93d3389b90800000000000000
+      internalID: -7234975817410519633
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Happy_v4_parts_face_clean_alpha_43
+      rect:
+        serializedVersion: 2
+        x: 305
+        y: 501
+        width: 120
+        height: 37
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 55afec9d12aac3490800000000000000
+      internalID: -7765144595128714667
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Happy_v4_parts_face_clean_alpha_44
+      rect:
+        serializedVersion: 2
+        x: 499
+        y: 479
+        width: 105
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 25993396869436ad0800000000000000
+      internalID: -2710241837956490926
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Happy_v4_parts_face_clean_alpha_45
+      rect:
+        serializedVersion: 2
+        x: 683
+        y: 479
+        width: 104
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dd3e054b48f0b71e0800000000000000
+      internalID: -2199146930405055523
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Happy_v4_parts_face_clean_alpha_46
+      rect:
+        serializedVersion: 2
+        x: 916
+        y: 442
+        width: 50
+        height: 59
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4aaa77712d714a100800000000000000
+      internalID: 118245681322764964
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Happy_v4_parts_face_clean_alpha_47
+      rect:
+        serializedVersion: 2
+        x: 1094
+        y: 437
+        width: 62
+        height: 51
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 845f6a0336b57d2d0800000000000000
+      internalID: -3254031724175755960
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Happy_v4_parts_face_clean_alpha_48
+      rect:
+        serializedVersion: 2
+        x: 66
+        y: 457
+        width: 133
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7c7f6de18312253d0800000000000000
+      internalID: -3219474258697193529
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Happy_v4_parts_face_clean_alpha_49
+      rect:
+        serializedVersion: 2
+        x: 210
+        y: 453
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0d4656b5647dd0910800000000000000
+      internalID: 1805335722826491088
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Happy_v4_parts_face_clean_alpha_50
+      rect:
+        serializedVersion: 2
+        x: 282
+        y: 452
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8acc477d3fb996ef0800000000000000
+      internalID: -114388843927122776
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Happy_v4_parts_face_clean_alpha_51
+      rect:
+        serializedVersion: 2
+        x: 298
+        y: 455
+        width: 135
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 08628f171cb1cc050800000000000000
+      internalID: 5822058935937934976
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Happy_v4_parts_face_clean_alpha_52
+      rect:
+        serializedVersion: 2
+        x: 68
+        y: 431
+        width: 127
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6f774ca906c834640800000000000000
+      internalID: 5063044752635885558
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Happy_v4_parts_face_clean_alpha_53
+      rect:
+        serializedVersion: 2
+        x: 202
+        y: 444
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c628f5c764a7e4100800000000000000
+      internalID: 94147085374292588
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Happy_v4_parts_face_clean_alpha_54
+      rect:
+        serializedVersion: 2
+        x: 212
+        y: 440
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 256a5eb3ab2a93140800000000000000
+      internalID: 4699966606890346066
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Happy_v4_parts_face_clean_alpha_55
+      rect:
+        serializedVersion: 2
+        x: 279
+        y: 439
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1b3002352e6ef82d0800000000000000
+      internalID: -3274144544343456847
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Happy_v4_parts_face_clean_alpha_56
+      rect:
+        serializedVersion: 2
+        x: 290
+        y: 443
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 20eaa027c858a8320800000000000000
+      internalID: 2561006176368766466
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Happy_v4_parts_face_clean_alpha_57
+      rect:
+        serializedVersion: 2
+        x: 303
+        y: 432
+        width: 127
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 878412755c902b240800000000000000
+      internalID: 4805914495532746872
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Happy_v4_parts_face_clean_alpha_58
+      rect:
+        serializedVersion: 2
+        x: 491
+        y: 352
+        width: 107
+        height: 94
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c9f5016ebdf2294a0800000000000000
+      internalID: -6588150683385438308
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Happy_v4_parts_face_clean_alpha_59
+      rect:
+        serializedVersion: 2
+        x: 682
+        y: 350
+        width: 107
+        height: 96
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fcaaee16eee0f9fa0800000000000000
+      internalID: -5791894178767131953
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Happy_v4_parts_face_clean_alpha_60
+      rect:
+        serializedVersion: 2
+        x: 85
+        y: 398
+        width: 112
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3b6809e6253d89660800000000000000
+      internalID: 7392891139324413619
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Happy_v4_parts_face_clean_alpha_61
+      rect:
+        serializedVersion: 2
+        x: 203
+        y: 428
+        width: 11
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5c054426ad7c79b90800000000000000
+      internalID: -7235094535581970235
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Happy_v4_parts_face_clean_alpha_62
+      rect:
+        serializedVersion: 2
+        x: 284
+        y: 427
+        width: 12
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7e2a80a1598853a90800000000000000
+      internalID: -7334806244134706457
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Happy_v4_parts_face_clean_alpha_63
+      rect:
+        serializedVersion: 2
+        x: 302
+        y: 399
+        width: 109
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b46171d7aa1e4c540800000000000000
+      internalID: 5027391206411671115
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Happy_v4_parts_face_clean_alpha_64
+      rect:
+        serializedVersion: 2
+        x: 81
+        y: 359
+        width: 117
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c2136047024866950800000000000000
+      internalID: 6441981591920455980
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Happy_v4_parts_face_clean_alpha_65
+      rect:
+        serializedVersion: 2
+        x: 299
+        y: 357
+        width: 116
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 08ebddb0f5b6efd60800000000000000
+      internalID: 7925890450183798400
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Happy_v4_parts_face_clean_alpha_66
+      rect:
+        serializedVersion: 2
+        x: 880
+        y: 368
+        width: 122
+        height: 37
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b01458ff46f4ce470800000000000000
+      internalID: 8425196298105602315
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Happy_v4_parts_face_clean_alpha_67
+      rect:
+        serializedVersion: 2
+        x: 210
+        y: 355
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a18f7fba870df2460800000000000000
+      internalID: 7219217944398002202
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Happy_v4_parts_face_clean_alpha_68
+      rect:
+        serializedVersion: 2
+        x: 281
+        y: 354
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 243983176d2d6a840800000000000000
+      internalID: 5235103435329147714
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Happy_v4_parts_face_clean_alpha_69
+      rect:
+        serializedVersion: 2
+        x: 80
+        y: 334
+        width: 115
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5c35ab3ff92fb0e80800000000000000
+      internalID: -8211202726777171003
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Happy_v4_parts_face_clean_alpha_70
+      rect:
+        serializedVersion: 2
+        x: 201
+        y: 345
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 444b782566d664080800000000000000
+      internalID: -9203548502246312892
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Happy_v4_parts_face_clean_alpha_71
+      rect:
+        serializedVersion: 2
+        x: 212
+        y: 341
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 165f61290620190e0800000000000000
+      internalID: -2265026523799554719
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Happy_v4_parts_face_clean_alpha_72
+      rect:
+        serializedVersion: 2
+        x: 278
+        y: 340
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2bf33aafdce2ca790800000000000000
+      internalID: -7517582215780024398
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Happy_v4_parts_face_clean_alpha_73
+      rect:
+        serializedVersion: 2
+        x: 289
+        y: 344
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 206e16b0af267d7a0800000000000000
+      internalID: -6352499923310483966
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Happy_v4_parts_face_clean_alpha_74
+      rect:
+        serializedVersion: 2
+        x: 302
+        y: 332
+        width: 109
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 34893ad18a717cc30800000000000000
+      internalID: 4379495173460301891
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Happy_v4_parts_face_clean_alpha_75
+      rect:
+        serializedVersion: 2
+        x: 88
+        y: 296
+        width: 110
+        height: 40
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a165c3209f4dc0660800000000000000
+      internalID: 7353486457538631194
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Happy_v4_parts_face_clean_alpha_76
+      rect:
+        serializedVersion: 2
+        x: 203
+        y: 328
+        width: 12
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bf77ece64dff115c0800000000000000
+      internalID: -4246331685776492549
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Happy_v4_parts_face_clean_alpha_77
+      rect:
+        serializedVersion: 2
+        x: 283
+        y: 328
+        width: 11
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 13803156e5dd51110800000000000000
+      internalID: 1231133470648109105
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Happy_v4_parts_face_clean_alpha_78
+      rect:
+        serializedVersion: 2
+        x: 299
+        y: 295
+        width: 99
+        height: 40
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0459f22f21d429e60800000000000000
+      internalID: 7967515434539783488
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Happy_v4_parts_face_clean_alpha_79
+      rect:
+        serializedVersion: 2
+        x: 869
+        y: 290
+        width: 145
+        height: 41
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8b283a79cba177780800000000000000
+      internalID: -8685443959060462920
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Happy_v4_parts_face_clean_alpha_80
+      rect:
+        serializedVersion: 2
+        x: 487
+        y: 271
+        width: 109
+        height: 48
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 848101a9ed50d5820800000000000000
+      internalID: 2908487387976833096
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Happy_v4_parts_face_clean_alpha_81
+      rect:
+        serializedVersion: 2
+        x: 679
+        y: 271
+        width: 108
+        height: 48
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 91dd1da9663e81040800000000000000
+      internalID: 4618691447692057881
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Happy_v4_parts_face_clean_alpha_82
+      rect:
+        serializedVersion: 2
+        x: 49
+        y: 96
+        width: 161
+        height: 138
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9636f1cb9c0cbeae0800000000000000
+      internalID: -1518908476630277271
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Happy_v4_parts_face_clean_alpha_83
+      rect:
+        serializedVersion: 2
+        x: 273
+        y: 113
+        width: 153
+        height: 120
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0bc6f03db5e4cce60800000000000000
+      internalID: 7983842395711040688
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Happy_v4_parts_face_clean_alpha_84
+      rect:
+        serializedVersion: 2
+        x: 476
+        y: 93
+        width: 148
+        height: 132
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 197c4c35222662230800000000000000
+      internalID: 3613683650585216913
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Happy_v4_parts_face_clean_alpha_85
+      rect:
+        serializedVersion: 2
+        x: 660
+        y: 96
+        width: 133
+        height: 132
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 000efa15695dc4a70800000000000000
+      internalID: 8812653412449509376
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Happy_v4_parts_face_clean_alpha_86
+      rect:
+        serializedVersion: 2
+        x: 845
+        y: 92
+        width: 141
+        height: 122
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 946cd5121d43bb6b0800000000000000
+      internalID: -5279568065349171639
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Happy_v4_parts_face_clean_alpha_87
+      rect:
+        serializedVersion: 2
+        x: 1033
+        y: 84
+        width: 149
+        height: 114
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4cc0c0ab441e707a0800000000000000
+      internalID: -6410907859243234108
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Happy_v4_parts_face_clean_alpha_0: 5703204753863258952
+      Happy_v4_parts_face_clean_alpha_1: -1307556155811093090
+      Happy_v4_parts_face_clean_alpha_10: 4818225195066147755
+      Happy_v4_parts_face_clean_alpha_11: -3193794502881435801
+      Happy_v4_parts_face_clean_alpha_12: -4511708866376010584
+      Happy_v4_parts_face_clean_alpha_13: 7424718631599793768
+      Happy_v4_parts_face_clean_alpha_14: -7729195588622164953
+      Happy_v4_parts_face_clean_alpha_15: 8656995924807708938
+      Happy_v4_parts_face_clean_alpha_16: -2725432076314339911
+      Happy_v4_parts_face_clean_alpha_17: -3162290315955600391
+      Happy_v4_parts_face_clean_alpha_18: 5191089163054816862
+      Happy_v4_parts_face_clean_alpha_19: 1776655779478799498
+      Happy_v4_parts_face_clean_alpha_2: -5487211741245887047
+      Happy_v4_parts_face_clean_alpha_20: -6406132307919377690
+      Happy_v4_parts_face_clean_alpha_21: 3871957372291988996
+      Happy_v4_parts_face_clean_alpha_22: -8573687102268068563
+      Happy_v4_parts_face_clean_alpha_23: 377507894313472179
+      Happy_v4_parts_face_clean_alpha_24: 8975870323679752021
+      Happy_v4_parts_face_clean_alpha_25: -7797592296636347338
+      Happy_v4_parts_face_clean_alpha_26: -7269914729385107043
+      Happy_v4_parts_face_clean_alpha_27: 1981054561727328080
+      Happy_v4_parts_face_clean_alpha_28: 1768879288930514522
+      Happy_v4_parts_face_clean_alpha_29: 431413157113747631
+      Happy_v4_parts_face_clean_alpha_3: -5600420435351823601
+      Happy_v4_parts_face_clean_alpha_30: -2647391720945444319
+      Happy_v4_parts_face_clean_alpha_31: -1506925893277356137
+      Happy_v4_parts_face_clean_alpha_32: -3661597255444066213
+      Happy_v4_parts_face_clean_alpha_33: -8459675826522577426
+      Happy_v4_parts_face_clean_alpha_34: -1709170672973163219
+      Happy_v4_parts_face_clean_alpha_35: 172824976598512509
+      Happy_v4_parts_face_clean_alpha_36: 4273588954142110363
+      Happy_v4_parts_face_clean_alpha_37: -4793576529882811877
+      Happy_v4_parts_face_clean_alpha_38: 3833259063148135968
+      Happy_v4_parts_face_clean_alpha_39: 4622969671209299372
+      Happy_v4_parts_face_clean_alpha_4: -6526237506996978317
+      Happy_v4_parts_face_clean_alpha_40: -5220421540534199981
+      Happy_v4_parts_face_clean_alpha_41: 8126975082932959247
+      Happy_v4_parts_face_clean_alpha_42: -7234975817410519633
+      Happy_v4_parts_face_clean_alpha_43: -7765144595128714667
+      Happy_v4_parts_face_clean_alpha_44: -2710241837956490926
+      Happy_v4_parts_face_clean_alpha_45: -2199146930405055523
+      Happy_v4_parts_face_clean_alpha_46: 118245681322764964
+      Happy_v4_parts_face_clean_alpha_47: -3254031724175755960
+      Happy_v4_parts_face_clean_alpha_48: -3219474258697193529
+      Happy_v4_parts_face_clean_alpha_49: 1805335722826491088
+      Happy_v4_parts_face_clean_alpha_5: -81750589543219248
+      Happy_v4_parts_face_clean_alpha_50: -114388843927122776
+      Happy_v4_parts_face_clean_alpha_51: 5822058935937934976
+      Happy_v4_parts_face_clean_alpha_52: 5063044752635885558
+      Happy_v4_parts_face_clean_alpha_53: 94147085374292588
+      Happy_v4_parts_face_clean_alpha_54: 4699966606890346066
+      Happy_v4_parts_face_clean_alpha_55: -3274144544343456847
+      Happy_v4_parts_face_clean_alpha_56: 2561006176368766466
+      Happy_v4_parts_face_clean_alpha_57: 4805914495532746872
+      Happy_v4_parts_face_clean_alpha_58: -6588150683385438308
+      Happy_v4_parts_face_clean_alpha_59: -5791894178767131953
+      Happy_v4_parts_face_clean_alpha_6: -7437631407305339847
+      Happy_v4_parts_face_clean_alpha_60: 7392891139324413619
+      Happy_v4_parts_face_clean_alpha_61: -7235094535581970235
+      Happy_v4_parts_face_clean_alpha_62: -7334806244134706457
+      Happy_v4_parts_face_clean_alpha_63: 5027391206411671115
+      Happy_v4_parts_face_clean_alpha_64: 6441981591920455980
+      Happy_v4_parts_face_clean_alpha_65: 7925890450183798400
+      Happy_v4_parts_face_clean_alpha_66: 8425196298105602315
+      Happy_v4_parts_face_clean_alpha_67: 7219217944398002202
+      Happy_v4_parts_face_clean_alpha_68: 5235103435329147714
+      Happy_v4_parts_face_clean_alpha_69: -8211202726777171003
+      Happy_v4_parts_face_clean_alpha_7: 8215284258026335776
+      Happy_v4_parts_face_clean_alpha_70: -9203548502246312892
+      Happy_v4_parts_face_clean_alpha_71: -2265026523799554719
+      Happy_v4_parts_face_clean_alpha_72: -7517582215780024398
+      Happy_v4_parts_face_clean_alpha_73: -6352499923310483966
+      Happy_v4_parts_face_clean_alpha_74: 4379495173460301891
+      Happy_v4_parts_face_clean_alpha_75: 7353486457538631194
+      Happy_v4_parts_face_clean_alpha_76: -4246331685776492549
+      Happy_v4_parts_face_clean_alpha_77: 1231133470648109105
+      Happy_v4_parts_face_clean_alpha_78: 7967515434539783488
+      Happy_v4_parts_face_clean_alpha_79: -8685443959060462920
+      Happy_v4_parts_face_clean_alpha_8: -7353290246105940988
+      Happy_v4_parts_face_clean_alpha_80: 2908487387976833096
+      Happy_v4_parts_face_clean_alpha_81: 4618691447692057881
+      Happy_v4_parts_face_clean_alpha_82: -1518908476630277271
+      Happy_v4_parts_face_clean_alpha_83: 7983842395711040688
+      Happy_v4_parts_face_clean_alpha_84: 3613683650585216913
+      Happy_v4_parts_face_clean_alpha_85: 8812653412449509376
+      Happy_v4_parts_face_clean_alpha_86: -5279568065349171639
+      Happy_v4_parts_face_clean_alpha_87: -6410907859243234108
+      Happy_v4_parts_face_clean_alpha_9: -8998317977068971806
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

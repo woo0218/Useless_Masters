@@ -1,0 +1,1560 @@
+fileFormatVersion: 2
+guid: 8e03c65305ab2410a899abbd7c419bc8
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 5003969812141330120
+    second: Happy_v3_tail_set_0
+  - first:
+      213: 5225619043329107006
+    second: Happy_v3_tail_set_1
+  - first:
+      213: 3906122901861363295
+    second: Happy_v3_tail_set_2
+  - first:
+      213: 3146927205598674886
+    second: Happy_v3_tail_set_3
+  - first:
+      213: 3827513316213976404
+    second: Happy_v3_tail_set_4
+  - first:
+      213: 2529578802997314071
+    second: Happy_v3_tail_set_5
+  - first:
+      213: -384552516148770391
+    second: Happy_v3_tail_set_6
+  - first:
+      213: -7222309119297250870
+    second: Happy_v3_tail_set_7
+  - first:
+      213: 5222676124343938812
+    second: Happy_v3_tail_set_8
+  - first:
+      213: -3584815022918100116
+    second: Happy_v3_tail_set_9
+  - first:
+      213: -6694915159029663710
+    second: Happy_v3_tail_set_10
+  - first:
+      213: 8471222827698122103
+    second: Happy_v3_tail_set_11
+  - first:
+      213: 8843204757648627607
+    second: Happy_v3_tail_set_12
+  - first:
+      213: 1506346021569046158
+    second: Happy_v3_tail_set_13
+  - first:
+      213: 755508381840462854
+    second: Happy_v3_tail_set_14
+  - first:
+      213: 5490623180014490504
+    second: Happy_v3_tail_set_15
+  - first:
+      213: -7371708121889132643
+    second: Happy_v3_tail_set_16
+  - first:
+      213: 2096824631192847424
+    second: Happy_v3_tail_set_17
+  - first:
+      213: -3469490219377983682
+    second: Happy_v3_tail_set_18
+  - first:
+      213: -512870557932396773
+    second: Happy_v3_tail_set_19
+  - first:
+      213: -1820310639018850566
+    second: Happy_v3_tail_set_20
+  - first:
+      213: -6752939135361336210
+    second: Happy_v3_tail_set_21
+  - first:
+      213: 7681128458416102447
+    second: Happy_v3_tail_set_22
+  - first:
+      213: 5800325458720383761
+    second: Happy_v3_tail_set_23
+  - first:
+      213: 2351717711488548101
+    second: Happy_v3_tail_set_24
+  - first:
+      213: -1489590634489163024
+    second: Happy_v3_tail_set_25
+  - first:
+      213: -8431282056910023853
+    second: Happy_v3_tail_set_26
+  - first:
+      213: -7696367818465914178
+    second: Happy_v3_tail_set_27
+  - first:
+      213: 4191111312303490879
+    second: Happy_v3_tail_set_28
+  - first:
+      213: -8568677933304802902
+    second: Happy_v3_tail_set_29
+  - first:
+      213: -4219015238996797753
+    second: Happy_v3_tail_set_30
+  - first:
+      213: -3792239932392174627
+    second: Happy_v3_tail_set_31
+  - first:
+      213: 2376338262170871801
+    second: Happy_v3_tail_set_32
+  - first:
+      213: -776012754044851939
+    second: Happy_v3_tail_set_33
+  - first:
+      213: 8403650012348512295
+    second: Happy_v3_tail_set_34
+  - first:
+      213: -1227597396813148325
+    second: Happy_v3_tail_set_35
+  - first:
+      213: -8546755898888860714
+    second: Happy_v3_tail_set_36
+  - first:
+      213: 5505725428931156880
+    second: Happy_v3_tail_set_37
+  - first:
+      213: -4125806622750719015
+    second: Happy_v3_tail_set_38
+  - first:
+      213: 1706631740323591331
+    second: Happy_v3_tail_set_39
+  - first:
+      213: 943379022225493524
+    second: Happy_v3_tail_set_40
+  - first:
+      213: 7749482775098213041
+    second: Happy_v3_tail_set_41
+  - first:
+      213: -6606846960902310981
+    second: Happy_v3_tail_set_42
+  - first:
+      213: 3778913753898256788
+    second: Happy_v3_tail_set_43
+  - first:
+      213: 1974991168929783070
+    second: Happy_v3_tail_set_44
+  - first:
+      213: 6933629691384093739
+    second: Happy_v3_tail_set_45
+  - first:
+      213: -6265074288016675972
+    second: Happy_v3_tail_set_46
+  - first:
+      213: 1427902918949387358
+    second: Happy_v3_tail_set_47
+  - first:
+      213: -7970790077951514568
+    second: Happy_v3_tail_set_48
+  - first:
+      213: 3050848423309892390
+    second: Happy_v3_tail_set_49
+  - first:
+      213: 8691890772770526562
+    second: Happy_v3_tail_set_50
+  - first:
+      213: -7046480233042751423
+    second: Happy_v3_tail_set_51
+  - first:
+      213: 7522336481326433566
+    second: Happy_v3_tail_set_52
+  - first:
+      213: 3017227640693879097
+    second: Happy_v3_tail_set_53
+  - first:
+      213: 2432699590686066541
+    second: Happy_v3_tail_set_54
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 1
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 180
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Happy_v3_tail_set_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 201
+        width: 51
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8ce467f280ca17540800000000000000
+      internalID: 5003969812141330120
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Happy_v3_tail_set_1
+      rect:
+        serializedVersion: 2
+        x: 50
+        y: 210
+        width: 51
+        height: 55
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e34e52955d0258840800000000000000
+      internalID: 5225619043329107006
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Happy_v3_tail_set_2
+      rect:
+        serializedVersion: 2
+        x: 88
+        y: 210
+        width: 103
+        height: 55
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f5ee67e6516553630800000000000000
+      internalID: 3906122901861363295
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Happy_v3_tail_set_3
+      rect:
+        serializedVersion: 2
+        x: 189
+        y: 210
+        width: 102
+        height: 55
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6cfb8bfce912cab20800000000000000
+      internalID: 3146927205598674886
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Happy_v3_tail_set_4
+      rect:
+        serializedVersion: 2
+        x: 285
+        y: 249
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 45de202051f0e1530800000000000000
+      internalID: 3827513316213976404
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Happy_v3_tail_set_5
+      rect:
+        serializedVersion: 2
+        x: 291
+        y: 210
+        width: 63
+        height: 55
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7124300e48eda1320800000000000000
+      internalID: 2529578802997314071
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Happy_v3_tail_set_6
+      rect:
+        serializedVersion: 2
+        x: 341
+        y: 0
+        width: 135
+        height: 265
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9a94875268bc9aaf0800000000000000
+      internalID: -384552516148770391
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Happy_v3_tail_set_7
+      rect:
+        serializedVersion: 2
+        x: 437
+        y: 0
+        width: 133
+        height: 265
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ac919361f1435cb90800000000000000
+      internalID: -7222309119297250870
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Happy_v3_tail_set_8
+      rect:
+        serializedVersion: 2
+        x: 564
+        y: 236
+        width: 6
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cfe2f60a34caa7840800000000000000
+      internalID: 5222676124343938812
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Happy_v3_tail_set_9
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 65
+        height: 211
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c6b9b75dabd204ec0800000000000000
+      internalID: -3584815022918100116
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Happy_v3_tail_set_10
+      rect:
+        serializedVersion: 2
+        x: 24
+        y: 197
+        width: 14
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 228b8a05222e613a0800000000000000
+      internalID: -6694915159029663710
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Happy_v3_tail_set_11
+      rect:
+        serializedVersion: 2
+        x: 57
+        y: 197
+        width: 7
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 77d60228744df8570800000000000000
+      internalID: 8471222827698122103
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Happy_v3_tail_set_12
+      rect:
+        serializedVersion: 2
+        x: 75
+        y: 197
+        width: 13
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 797d0bfafdf59ba70800000000000000
+      internalID: 8843204757648627607
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Happy_v3_tail_set_13
+      rect:
+        serializedVersion: 2
+        x: 78
+        y: 205
+        width: 11
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e862274c9bd97e410800000000000000
+      internalID: 1506346021569046158
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Happy_v3_tail_set_14
+      rect:
+        serializedVersion: 2
+        x: 101
+        y: 197
+        width: 13
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6045e64deda1c7a00800000000000000
+      internalID: 755508381840462854
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Happy_v3_tail_set_15
+      rect:
+        serializedVersion: 2
+        x: 126
+        y: 197
+        width: 14
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8831a4011bc923c40800000000000000
+      internalID: 5490623180014490504
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Happy_v3_tail_set_16
+      rect:
+        serializedVersion: 2
+        x: 151
+        y: 198
+        width: 14
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d9fafe6258e62b990800000000000000
+      internalID: -7371708121889132643
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Happy_v3_tail_set_17
+      rect:
+        serializedVersion: 2
+        x: 177
+        y: 198
+        width: 13
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0440a8284ea691d10800000000000000
+      internalID: 2096824631192847424
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Happy_v3_tail_set_18
+      rect:
+        serializedVersion: 2
+        x: 189
+        y: 10
+        width: 97
+        height: 201
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e3f78421705e9dfc0800000000000000
+      internalID: -3469490219377983682
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Happy_v3_tail_set_19
+      rect:
+        serializedVersion: 2
+        x: 265
+        y: 0
+        width: 98
+        height: 211
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b1fdea2e1fae1e8f0800000000000000
+      internalID: -512870557932396773
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Happy_v3_tail_set_20
+      rect:
+        serializedVersion: 2
+        x: 278
+        y: 197
+        width: 14
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: af6ca644e15fcb6e0800000000000000
+      internalID: -1820310639018850566
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Happy_v3_tail_set_21
+      rect:
+        serializedVersion: 2
+        x: 328
+        y: 197
+        width: 14
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e6c34fe82adb842a0800000000000000
+      internalID: -6752939135361336210
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Happy_v3_tail_set_22
+      rect:
+        serializedVersion: 2
+        x: 565
+        y: 210
+        width: 5
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f2c1906f2a9d89a60800000000000000
+      internalID: 7681128458416102447
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Happy_v3_tail_set_23
+      rect:
+        serializedVersion: 2
+        x: 63
+        y: 186
+        width: 13
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 113eea4f545ee7050800000000000000
+      internalID: 5800325458720383761
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Happy_v3_tail_set_24
+      rect:
+        serializedVersion: 2
+        x: 75
+        y: 174
+        width: 14
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 50df4457ccaf2a020800000000000000
+      internalID: 2351717711488548101
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Happy_v3_tail_set_25
+      rect:
+        serializedVersion: 2
+        x: 88
+        y: 186
+        width: 11
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0f2568ac539e35be0800000000000000
+      internalID: -1489590634489163024
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Happy_v3_tail_set_26
+      rect:
+        serializedVersion: 2
+        x: 95
+        y: 187
+        width: 6
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 353d0ccd3a11efa80800000000000000
+      internalID: -8431282056910023853
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Happy_v3_tail_set_27
+      rect:
+        serializedVersion: 2
+        x: 100
+        y: 174
+        width: 14
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: eb257970f32013590800000000000000
+      internalID: -7696367818465914178
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Happy_v3_tail_set_28
+      rect:
+        serializedVersion: 2
+        x: 113
+        y: 0
+        width: 90
+        height: 199
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f3788f77881d92a30800000000000000
+      internalID: 4191111312303490879
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Happy_v3_tail_set_29
+      rect:
+        serializedVersion: 2
+        x: 564
+        y: 186
+        width: 6
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aa193a681d0f51980800000000000000
+      internalID: -8568677933304802902
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Happy_v3_tail_set_30
+      rect:
+        serializedVersion: 2
+        x: 63
+        y: 162
+        width: 13
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7c6d2a15efb0375c0800000000000000
+      internalID: -4219015238996797753
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Happy_v3_tail_set_31
+      rect:
+        serializedVersion: 2
+        x: 75
+        y: 149
+        width: 14
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ddb86b6afd14f5bc0800000000000000
+      internalID: -3792239932392174627
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Happy_v3_tail_set_32
+      rect:
+        serializedVersion: 2
+        x: 88
+        y: 162
+        width: 14
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9f72dde1f037af020800000000000000
+      internalID: 2376338262170871801
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Happy_v3_tail_set_33
+      rect:
+        serializedVersion: 2
+        x: 100
+        y: 149
+        width: 14
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d19ebfdf28c0b35f0800000000000000
+      internalID: -776012754044851939
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Happy_v3_tail_set_34
+      rect:
+        serializedVersion: 2
+        x: 565
+        y: 162
+        width: 5
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7287dba6923cf9470800000000000000
+      internalID: 8403650012348512295
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Happy_v3_tail_set_35
+      rect:
+        serializedVersion: 2
+        x: 63
+        y: 142
+        width: 13
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b5f02c3fba2b6fee0800000000000000
+      internalID: -1227597396813148325
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Happy_v3_tail_set_36
+      rect:
+        serializedVersion: 2
+        x: 63
+        y: 137
+        width: 9
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6db41c8eac2d36980800000000000000
+      internalID: -8546755898888860714
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Happy_v3_tail_set_37
+      rect:
+        serializedVersion: 2
+        x: 88
+        y: 137
+        width: 13
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 09bd6466b14486c40800000000000000
+      internalID: 5505725428931156880
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Happy_v3_tail_set_38
+      rect:
+        serializedVersion: 2
+        x: 50
+        y: 10
+        width: 78
+        height: 128
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9d34dfe6cb03eb6c0800000000000000
+      internalID: -4125806622750719015
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Happy_v3_tail_set_39
+      rect:
+        serializedVersion: 2
+        x: 564
+        y: 124
+        width: 6
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3a4f464968c2fa710800000000000000
+      internalID: 1706631740323591331
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Happy_v3_tail_set_40
+      rect:
+        serializedVersion: 2
+        x: 564
+        y: 100
+        width: 6
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 41e4e44f83e871d00800000000000000
+      internalID: 943379022225493524
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Happy_v3_tail_set_41
+      rect:
+        serializedVersion: 2
+        x: 564
+        y: 74
+        width: 6
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1b2ccb28681bb8b60800000000000000
+      internalID: 7749482775098213041
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Happy_v3_tail_set_42
+      rect:
+        serializedVersion: 2
+        x: 564
+        y: 36
+        width: 6
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bb37c0291b3cf44a0800000000000000
+      internalID: -6606846960902310981
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Happy_v3_tail_set_43
+      rect:
+        serializedVersion: 2
+        x: 564
+        y: 15
+        width: 6
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 49981f1a906617430800000000000000
+      internalID: 3778913753898256788
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Happy_v3_tail_set_44
+      rect:
+        serializedVersion: 2
+        x: 564
+        y: 10
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e1dd7921104986b10800000000000000
+      internalID: 1974991168929783070
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Happy_v3_tail_set_45
+      rect:
+        serializedVersion: 2
+        x: 50
+        y: 0
+        width: 14
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b2cdc07e773393060800000000000000
+      internalID: 6933629691384093739
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Happy_v3_tail_set_46
+      rect:
+        serializedVersion: 2
+        x: 75
+        y: 0
+        width: 14
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c7b255bf02cfd09a0800000000000000
+      internalID: -6265074288016675972
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Happy_v3_tail_set_47
+      rect:
+        serializedVersion: 2
+        x: 100
+        y: 0
+        width: 14
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e5cb8b1b32ee0d310800000000000000
+      internalID: 1427902918949387358
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Happy_v3_tail_set_48
+      rect:
+        serializedVersion: 2
+        x: 114
+        y: 5
+        width: 9
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 838ed78b7a0126190800000000000000
+      internalID: -7970790077951514568
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Happy_v3_tail_set_49
+      rect:
+        serializedVersion: 2
+        x: 139
+        y: 0
+        width: 13
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 62b52f61a7ac65a20800000000000000
+      internalID: 3050848423309892390
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Happy_v3_tail_set_50
+      rect:
+        serializedVersion: 2
+        x: 164
+        y: 0
+        width: 14
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2659b713b9ccf9870800000000000000
+      internalID: 8691890772770526562
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Happy_v3_tail_set_51
+      rect:
+        serializedVersion: 2
+        x: 189
+        y: 0
+        width: 14
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 140dca8df8fd53e90800000000000000
+      internalID: -7046480233042751423
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Happy_v3_tail_set_52
+      rect:
+        serializedVersion: 2
+        x: 227
+        y: 0
+        width: 14
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e158c6abc25b46860800000000000000
+      internalID: 7522336481326433566
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Happy_v3_tail_set_53
+      rect:
+        serializedVersion: 2
+        x: 252
+        y: 0
+        width: 14
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9317c02ad885fd920800000000000000
+      internalID: 3017227640693879097
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Happy_v3_tail_set_54
+      rect:
+        serializedVersion: 2
+        x: 500
+        y: 0
+        width: 14
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d67c414836fa2c120800000000000000
+      internalID: 2432699590686066541
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Happy_v3_tail_set_0: 5003969812141330120
+      Happy_v3_tail_set_1: 5225619043329107006
+      Happy_v3_tail_set_10: -6694915159029663710
+      Happy_v3_tail_set_11: 8471222827698122103
+      Happy_v3_tail_set_12: 8843204757648627607
+      Happy_v3_tail_set_13: 1506346021569046158
+      Happy_v3_tail_set_14: 755508381840462854
+      Happy_v3_tail_set_15: 5490623180014490504
+      Happy_v3_tail_set_16: -7371708121889132643
+      Happy_v3_tail_set_17: 2096824631192847424
+      Happy_v3_tail_set_18: -3469490219377983682
+      Happy_v3_tail_set_19: -512870557932396773
+      Happy_v3_tail_set_2: 3906122901861363295
+      Happy_v3_tail_set_20: -1820310639018850566
+      Happy_v3_tail_set_21: -6752939135361336210
+      Happy_v3_tail_set_22: 7681128458416102447
+      Happy_v3_tail_set_23: 5800325458720383761
+      Happy_v3_tail_set_24: 2351717711488548101
+      Happy_v3_tail_set_25: -1489590634489163024
+      Happy_v3_tail_set_26: -8431282056910023853
+      Happy_v3_tail_set_27: -7696367818465914178
+      Happy_v3_tail_set_28: 4191111312303490879
+      Happy_v3_tail_set_29: -8568677933304802902
+      Happy_v3_tail_set_3: 3146927205598674886
+      Happy_v3_tail_set_30: -4219015238996797753
+      Happy_v3_tail_set_31: -3792239932392174627
+      Happy_v3_tail_set_32: 2376338262170871801
+      Happy_v3_tail_set_33: -776012754044851939
+      Happy_v3_tail_set_34: 8403650012348512295
+      Happy_v3_tail_set_35: -1227597396813148325
+      Happy_v3_tail_set_36: -8546755898888860714
+      Happy_v3_tail_set_37: 5505725428931156880
+      Happy_v3_tail_set_38: -4125806622750719015
+      Happy_v3_tail_set_39: 1706631740323591331
+      Happy_v3_tail_set_4: 3827513316213976404
+      Happy_v3_tail_set_40: 943379022225493524
+      Happy_v3_tail_set_41: 7749482775098213041
+      Happy_v3_tail_set_42: -6606846960902310981
+      Happy_v3_tail_set_43: 3778913753898256788
+      Happy_v3_tail_set_44: 1974991168929783070
+      Happy_v3_tail_set_45: 6933629691384093739
+      Happy_v3_tail_set_46: -6265074288016675972
+      Happy_v3_tail_set_47: 1427902918949387358
+      Happy_v3_tail_set_48: -7970790077951514568
+      Happy_v3_tail_set_49: 3050848423309892390
+      Happy_v3_tail_set_5: 2529578802997314071
+      Happy_v3_tail_set_50: 8691890772770526562
+      Happy_v3_tail_set_51: -7046480233042751423
+      Happy_v3_tail_set_52: 7522336481326433566
+      Happy_v3_tail_set_53: 3017227640693879097
+      Happy_v3_tail_set_54: 2432699590686066541
+      Happy_v3_tail_set_6: -384552516148770391
+      Happy_v3_tail_set_7: -7222309119297250870
+      Happy_v3_tail_set_8: 5222676124343938812
+      Happy_v3_tail_set_9: -3584815022918100116
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

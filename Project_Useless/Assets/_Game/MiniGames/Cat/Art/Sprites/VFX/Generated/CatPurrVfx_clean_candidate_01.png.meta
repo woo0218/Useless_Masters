@@ -1,0 +1,1014 @@
+fileFormatVersion: 2
+guid: f4177214b9b644651bffe8938308a042
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -4573216544230519862
+    second: CatPurrVfx_clean_candidate_01_0
+  - first:
+      213: -4425082619555553038
+    second: CatPurrVfx_clean_candidate_01_1
+  - first:
+      213: -3128506210777793918
+    second: CatPurrVfx_clean_candidate_01_2
+  - first:
+      213: -2439419421125902647
+    second: CatPurrVfx_clean_candidate_01_3
+  - first:
+      213: -6146416677093991279
+    second: CatPurrVfx_clean_candidate_01_4
+  - first:
+      213: 580616058375938766
+    second: CatPurrVfx_clean_candidate_01_5
+  - first:
+      213: -150775975861654704
+    second: CatPurrVfx_clean_candidate_01_6
+  - first:
+      213: 3346758173356663887
+    second: CatPurrVfx_clean_candidate_01_7
+  - first:
+      213: 3211651393752237677
+    second: CatPurrVfx_clean_candidate_01_8
+  - first:
+      213: -293134323767948917
+    second: CatPurrVfx_clean_candidate_01_9
+  - first:
+      213: 9180968127975730559
+    second: CatPurrVfx_clean_candidate_01_10
+  - first:
+      213: 7911753330056492524
+    second: CatPurrVfx_clean_candidate_01_11
+  - first:
+      213: 44946978464946782
+    second: CatPurrVfx_clean_candidate_01_12
+  - first:
+      213: 4958997362963780206
+    second: CatPurrVfx_clean_candidate_01_13
+  - first:
+      213: -2743382768846811561
+    second: CatPurrVfx_clean_candidate_01_14
+  - first:
+      213: 1789993884493276724
+    second: CatPurrVfx_clean_candidate_01_15
+  - first:
+      213: 4437171608401629287
+    second: CatPurrVfx_clean_candidate_01_16
+  - first:
+      213: -4002992246431376131
+    second: CatPurrVfx_clean_candidate_01_17
+  - first:
+      213: 3770168275364973468
+    second: CatPurrVfx_clean_candidate_01_18
+  - first:
+      213: 910640336953931071
+    second: CatPurrVfx_clean_candidate_01_19
+  - first:
+      213: -2607647178311655016
+    second: CatPurrVfx_clean_candidate_01_20
+  - first:
+      213: 6060874023977157523
+    second: CatPurrVfx_clean_candidate_01_21
+  - first:
+      213: 7484741383316919700
+    second: CatPurrVfx_clean_candidate_01_22
+  - first:
+      213: 2953123690427061608
+    second: CatPurrVfx_clean_candidate_01_23
+  - first:
+      213: 750386885297088167
+    second: CatPurrVfx_clean_candidate_01_24
+  - first:
+      213: -2223181890079882517
+    second: CatPurrVfx_clean_candidate_01_25
+  - first:
+      213: 4660323979844649894
+    second: CatPurrVfx_clean_candidate_01_26
+  - first:
+      213: -5649725633945554546
+    second: CatPurrVfx_clean_candidate_01_27
+  - first:
+      213: 5157333095938294503
+    second: CatPurrVfx_clean_candidate_01_28
+  - first:
+      213: -2402067901657952597
+    second: CatPurrVfx_clean_candidate_01_29
+  - first:
+      213: -5836893081384089098
+    second: CatPurrVfx_clean_candidate_01_30
+  - first:
+      213: -5740062765735936187
+    second: CatPurrVfx_clean_candidate_01_31
+  - first:
+      213: -3754493107785779250
+    second: CatPurrVfx_clean_candidate_01_32
+  - first:
+      213: 8190691644746105897
+    second: CatPurrVfx_clean_candidate_01_33
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: CatPurrVfx_clean_candidate_01_0
+      rect:
+        serializedVersion: 2
+        x: 191
+        y: 728
+        width: 59
+        height: 81
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: acb433078cba880c0800000000000000
+      internalID: -4573216544230519862
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CatPurrVfx_clean_candidate_01_1
+      rect:
+        serializedVersion: 2
+        x: 203
+        y: 708
+        width: 119
+        height: 184
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2f0e2a77dc2f692c0800000000000000
+      internalID: -4425082619555553038
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CatPurrVfx_clean_candidate_01_2
+      rect:
+        serializedVersion: 2
+        x: 555
+        y: 715
+        width: 54
+        height: 84
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 28a7cf44d205594d0800000000000000
+      internalID: -3128506210777793918
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CatPurrVfx_clean_candidate_01_3
+      rect:
+        serializedVersion: 2
+        x: 576
+        y: 702
+        width: 97
+        height: 178
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9cef99906f0752ed0800000000000000
+      internalID: -2439419421125902647
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CatPurrVfx_clean_candidate_01_4
+      rect:
+        serializedVersion: 2
+        x: 860
+        y: 721
+        width: 127
+        height: 159
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 19c9648e89a83baa0800000000000000
+      internalID: -6146416677093991279
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CatPurrVfx_clean_candidate_01_5
+      rect:
+        serializedVersion: 2
+        x: 935
+        y: 721
+        width: 59
+        height: 78
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ec2a2669a33ce0800800000000000000
+      internalID: 580616058375938766
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CatPurrVfx_clean_candidate_01_6
+      rect:
+        serializedVersion: 2
+        x: 1235
+        y: 714
+        width: 128
+        height: 178
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 05b6a1e7c0658edf0800000000000000
+      internalID: -150775975861654704
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CatPurrVfx_clean_candidate_01_7
+      rect:
+        serializedVersion: 2
+        x: 1308
+        y: 727
+        width: 66
+        height: 84
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f442f08a3d2127e20800000000000000
+      internalID: 3346758173356663887
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CatPurrVfx_clean_candidate_01_8
+      rect:
+        serializedVersion: 2
+        x: 196
+        y: 420
+        width: 61
+        height: 97
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d668df23de3129c20800000000000000
+      internalID: 3211651393752237677
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CatPurrVfx_clean_candidate_01_9
+      rect:
+        serializedVersion: 2
+        x: 234
+        y: 421
+        width: 91
+        height: 157
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b894658b2e39eebf0800000000000000
+      internalID: -293134323767948917
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CatPurrVfx_clean_candidate_01_10
+      rect:
+        serializedVersion: 2
+        x: 574
+        y: 433
+        width: 128
+        height: 149
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f7d2d2a9ed9596f70800000000000000
+      internalID: 9180968127975730559
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CatPurrVfx_clean_candidate_01_11
+      rect:
+        serializedVersion: 2
+        x: 628
+        y: 414
+        width: 87
+        height: 105
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ce5f7844cb13ccd60800000000000000
+      internalID: 7911753330056492524
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CatPurrVfx_clean_candidate_01_12
+      rect:
+        serializedVersion: 2
+        x: 952
+        y: 418
+        width: 79
+        height: 101
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e5a512de90faf9000800000000000000
+      internalID: 44946978464946782
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CatPurrVfx_clean_candidate_01_13
+      rect:
+        serializedVersion: 2
+        x: 973
+        y: 435
+        width: 112
+        height: 146
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e621e85e3d5e1d440800000000000000
+      internalID: 4958997362963780206
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CatPurrVfx_clean_candidate_01_14
+      rect:
+        serializedVersion: 2
+        x: 1261
+        y: 421
+        width: 99
+        height: 169
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 75e45f328eb8de9d0800000000000000
+      internalID: -2743382768846811561
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CatPurrVfx_clean_candidate_01_15
+      rect:
+        serializedVersion: 2
+        x: 1328
+        y: 421
+        width: 66
+        height: 97
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 436e75344f557d810800000000000000
+      internalID: 1789993884493276724
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CatPurrVfx_clean_candidate_01_16
+      rect:
+        serializedVersion: 2
+        x: 272
+        y: 208
+        width: 61
+        height: 61
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7605a369110049d30800000000000000
+      internalID: 4437171608401629287
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CatPurrVfx_clean_candidate_01_17
+      rect:
+        serializedVersion: 2
+        x: 635
+        y: 259
+        width: 11
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dfc90d8b2c38278c0800000000000000
+      internalID: -4002992246431376131
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CatPurrVfx_clean_candidate_01_18
+      rect:
+        serializedVersion: 2
+        x: 562
+        y: 205
+        width: 37
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c9b839c3214525430800000000000000
+      internalID: 3770168275364973468
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CatPurrVfx_clean_candidate_01_19
+      rect:
+        serializedVersion: 2
+        x: 935
+        y: 240
+        width: 11
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f35f74acf8e33ac00800000000000000
+      internalID: 910640336953931071
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CatPurrVfx_clean_candidate_01_20
+      rect:
+        serializedVersion: 2
+        x: 967
+        y: 179
+        width: 63
+        height: 66
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8912f2d05b6cfcbd0800000000000000
+      internalID: -2607647178311655016
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CatPurrVfx_clean_candidate_01_21
+      rect:
+        serializedVersion: 2
+        x: 1051
+        y: 240
+        width: 10
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3930d8b10dc8c1450800000000000000
+      internalID: 6060874023977157523
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CatPurrVfx_clean_candidate_01_22
+      rect:
+        serializedVersion: 2
+        x: 1262
+        y: 207
+        width: 45
+        height: 50
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 495554cd1a42fd760800000000000000
+      internalID: 7484741383316919700
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CatPurrVfx_clean_candidate_01_23
+      rect:
+        serializedVersion: 2
+        x: 209
+        y: 213
+        width: 10
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 86512b1a95a9bf820800000000000000
+      internalID: 2953123690427061608
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CatPurrVfx_clean_candidate_01_24
+      rect:
+        serializedVersion: 2
+        x: 1337
+        y: 220
+        width: 11
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7a6ae3e75e8e96a00800000000000000
+      internalID: 750386885297088167
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CatPurrVfx_clean_candidate_01_25
+      rect:
+        serializedVersion: 2
+        x: 255
+        y: 200
+        width: 13
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: be205b299dba521e0800000000000000
+      internalID: -2223181890079882517
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CatPurrVfx_clean_candidate_01_26
+      rect:
+        serializedVersion: 2
+        x: 607
+        y: 154
+        width: 56
+        height: 63
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6a300ecd7fbcca040800000000000000
+      internalID: 4660323979844649894
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CatPurrVfx_clean_candidate_01_27
+      rect:
+        serializedVersion: 2
+        x: 273
+        y: 132
+        width: 46
+        height: 44
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e81b14e28742891b0800000000000000
+      internalID: -5649725633945554546
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CatPurrVfx_clean_candidate_01_28
+      rect:
+        serializedVersion: 2
+        x: 563
+        y: 160
+        width: 11
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7e284c34027829740800000000000000
+      internalID: 5157333095938294503
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CatPurrVfx_clean_candidate_01_29
+      rect:
+        serializedVersion: 2
+        x: 935
+        y: 159
+        width: 11
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bae4f4b58f32aaed0800000000000000
+      internalID: -2402067901657952597
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CatPurrVfx_clean_candidate_01_30
+      rect:
+        serializedVersion: 2
+        x: 1032
+        y: 153
+        width: 10
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6f98a2ceaa03ffea0800000000000000
+      internalID: -5836893081384089098
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CatPurrVfx_clean_candidate_01_31
+      rect:
+        serializedVersion: 2
+        x: 1268
+        y: 153
+        width: 12
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 54ffcd3a3533750b0800000000000000
+      internalID: -5740062765735936187
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CatPurrVfx_clean_candidate_01_32
+      rect:
+        serializedVersion: 2
+        x: 1307
+        y: 146
+        width: 37
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ec7b6ce196c55ebc0800000000000000
+      internalID: -3754493107785779250
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CatPurrVfx_clean_candidate_01_33
+      rect:
+        serializedVersion: 2
+        x: 215
+        y: 145
+        width: 11
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9240add97ae2ba170800000000000000
+      internalID: 8190691644746105897
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      CatPurrVfx_clean_candidate_01_0: -4573216544230519862
+      CatPurrVfx_clean_candidate_01_1: -4425082619555553038
+      CatPurrVfx_clean_candidate_01_10: 9180968127975730559
+      CatPurrVfx_clean_candidate_01_11: 7911753330056492524
+      CatPurrVfx_clean_candidate_01_12: 44946978464946782
+      CatPurrVfx_clean_candidate_01_13: 4958997362963780206
+      CatPurrVfx_clean_candidate_01_14: -2743382768846811561
+      CatPurrVfx_clean_candidate_01_15: 1789993884493276724
+      CatPurrVfx_clean_candidate_01_16: 4437171608401629287
+      CatPurrVfx_clean_candidate_01_17: -4002992246431376131
+      CatPurrVfx_clean_candidate_01_18: 3770168275364973468
+      CatPurrVfx_clean_candidate_01_19: 910640336953931071
+      CatPurrVfx_clean_candidate_01_2: -3128506210777793918
+      CatPurrVfx_clean_candidate_01_20: -2607647178311655016
+      CatPurrVfx_clean_candidate_01_21: 6060874023977157523
+      CatPurrVfx_clean_candidate_01_22: 7484741383316919700
+      CatPurrVfx_clean_candidate_01_23: 2953123690427061608
+      CatPurrVfx_clean_candidate_01_24: 750386885297088167
+      CatPurrVfx_clean_candidate_01_25: -2223181890079882517
+      CatPurrVfx_clean_candidate_01_26: 4660323979844649894
+      CatPurrVfx_clean_candidate_01_27: -5649725633945554546
+      CatPurrVfx_clean_candidate_01_28: 5157333095938294503
+      CatPurrVfx_clean_candidate_01_29: -2402067901657952597
+      CatPurrVfx_clean_candidate_01_3: -2439419421125902647
+      CatPurrVfx_clean_candidate_01_30: -5836893081384089098
+      CatPurrVfx_clean_candidate_01_31: -5740062765735936187
+      CatPurrVfx_clean_candidate_01_32: -3754493107785779250
+      CatPurrVfx_clean_candidate_01_33: 8190691644746105897
+      CatPurrVfx_clean_candidate_01_4: -6146416677093991279
+      CatPurrVfx_clean_candidate_01_5: 580616058375938766
+      CatPurrVfx_clean_candidate_01_6: -150775975861654704
+      CatPurrVfx_clean_candidate_01_7: 3346758173356663887
+      CatPurrVfx_clean_candidate_01_8: 3211651393752237677
+      CatPurrVfx_clean_candidate_01_9: -293134323767948917
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
